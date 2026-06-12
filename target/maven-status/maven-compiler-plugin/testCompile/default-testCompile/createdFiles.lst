@@ -1,6 +1,5 @@
-dojo\CocktailSteps.class
 banque\RunCucumberTest.class
-dojo\RunCucumberTest.class
+GenerateReport.class
 banque\CommonSteps.class
 banque\RetraitSteps.class
 banque\VirementSteps.class
