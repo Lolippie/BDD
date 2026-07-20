@@ -14,7 +14,7 @@ public class MFASteps {
     @Given("je suis connecté en tant que {string}")
     public void je_suis_connecté_en_tant_que(String utilisateur) {
         this.utilisateur = utilisateur;
-        System.out.println("Connexion de l'utilisateur : " + utilisateur);git a
+        System.out.println("Connexion de l'utilisateur : " + utilisateur);
     }
 
     @Given("je suis sur la page {string}")
