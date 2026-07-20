@@ -1,0 +1,949 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="dojo.RunCucumberTest" time="85.139" tests="23" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="Z:\cours ESGI\BDD\cucumber-course\bdd\target\test-classes;Z:\cours ESGI\BDD\cucumber-course\bdd\target\classes;C:\Users\charl\.m2\repository\io\cucumber\cucumber-java\7.18.0\cucumber-java-7.18.0.jar;C:\Users\charl\.m2\repository\io\cucumber\cucumber-core\7.18.0\cucumber-core-7.18.0.jar;C:\Users\charl\.m2\repository\io\cucumber\cucumber-gherkin\7.18.0\cucumber-gherkin-7.18.0.jar;C:\Users\charl\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.18.0\cucumber-gherkin-messages-7.18.0.jar;C:\Users\charl\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\charl\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\charl\.m2\repository\io\cucumber\testng-xml-formatter\0.1.0\testng-xml-formatter-0.1.0.jar;C:\Users\charl\.m2\repository\io\cucumber\query\12.2.0\query-12.2.0.jar;C:\Users\charl\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\charl\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\charl\.m2\repository\io\cucumber\datatable\7.18.0\datatable-7.18.0.jar;C:\Users\charl\.m2\repository\io\cucumber\cucumber-plugin\7.18.0\cucumber-plugin-7.18.0.jar;C:\Users\charl\.m2\repository\io\cucumber\docstring\7.18.0\docstring-7.18.0.jar;C:\Users\charl\.m2\repository\io\cucumber\html-formatter\21.3.1\html-formatter-21.3.1.jar;C:\Users\charl\.m2\repository\io\cucumber\junit-xml-formatter\0.4.0\junit-xml-formatter-0.4.0.jar;C:\Users\charl\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\charl\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\charl\.m2\repository\io\cucumber\cucumber-junit\7.18.0\cucumber-junit-7.18.0.jar;C:\Users\charl\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\charl\.m2\repository\org\hamcrest\hamcrest-core\2.2\hamcrest-core-2.2.jar;C:\Users\charl\.m2\repository\org\junit\vintage\junit-vintage-engine\5.10.1\junit-vintage-engine-5.10.1.jar;C:\Users\charl\.m2\repository\org\junit\platform\junit-platform-engine\1.10.1\junit-platform-engine-1.10.1.jar;C:\Users\charl\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\charl\.m2\repository\org\junit\platform\junit-platform-commons\1.10.1\junit-platform-commons-1.10.1.jar;C:\Users\charl\.m2\repository\net\masterthought\cucumber-reporting\5.8.0\cucumber-reporting-5.8.0.jar;C:\Users\charl\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.15.3\jackson-databind-2.15.3.jar;C:\Users\charl\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.15.3\jackson-annotations-2.15.3.jar;C:\Users\charl\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.15.3\jackson-core-2.15.3.jar;C:\Users\charl\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.15.3\jackson-datatype-jsr310-2.15.3.jar;C:\Users\charl\.m2\repository\org\apache\velocity\velocity-engine-core\2.3\velocity-engine-core-2.3.jar;C:\Users\charl\.m2\repository\joda-time\joda-time\2.12.6\joda-time-2.12.6.jar;C:\Users\charl\.m2\repository\org\apache\commons\commons-configuration2\2.9.0\commons-configuration2-2.9.0.jar;C:\Users\charl\.m2\repository\org\apache\commons\commons-lang3\3.13.0\commons-lang3-3.13.0.jar;C:\Users\charl\.m2\repository\commons-io\commons-io\2.15.1\commons-io-2.15.1.jar;C:\Users\charl\.m2\repository\org\apache\commons\commons-text\1.11.0\commons-text-1.11.0.jar;C:\Users\charl\.m2\repository\org\jsoup\jsoup\1.17.2\jsoup-1.17.2.jar;C:\Users\charl\.m2\repository\com\googlecode\owasp-java-html-sanitizer\owasp-java-html-sanitizer\20220608.1\owasp-java-html-sanitizer-20220608.1.jar;C:\Users\charl\.m2\repository\com\google\guava\guava\33.0.0-jre\guava-33.0.0-jre.jar;C:\Users\charl\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\charl\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\charl\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\charl\.m2\repository\org\checkerframework\checker-qual\3.41.0\checker-qual-3.41.0.jar;C:\Users\charl\.m2\repository\com\google\errorprone\error_prone_annotations\2.23.0\error_prone_annotations-2.23.0.jar;C:\Users\charl\.m2\repository\com\google\j2objc\j2objc-annotations\2.8\j2objc-annotations-2.8.jar;C:\Users\charl\.m2\repository\org\slf4j\slf4j-api\2.0.9\slf4j-api-2.0.9.jar;C:\Users\charl\.m2\repository\org\slf4j\jcl-over-slf4j\2.0.9\jcl-over-slf4j-2.0.9.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-java\4.14.1\selenium-java-4.14.1.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-api\4.14.1\selenium-api-4.14.1.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.14.1\selenium-chrome-driver-4.14.1.jar;C:\Users\charl\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.14.1\selenium-chromium-driver-4.14.1.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-json\4.14.1\selenium-json-4.14.1.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.14.1\selenium-manager-4.14.1.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v116\4.14.1\selenium-devtools-v116-4.14.1.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v117\4.14.1\selenium-devtools-v117-4.14.1.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v118\4.14.1\selenium-devtools-v118-4.14.1.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.14.1\selenium-devtools-v85-4.14.1.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.14.1\selenium-edge-driver-4.14.1.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.14.1\selenium-firefox-driver-4.14.1.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-http\4.14.1\selenium-http-4.14.1.jar;C:\Users\charl\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.14.1\selenium-ie-driver-4.14.1.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.14.1\selenium-remote-driver-4.14.1.jar;C:\Users\charl\.m2\repository\io\opentelemetry\opentelemetry-api\1.31.0\opentelemetry-api-1.31.0.jar;C:\Users\charl\.m2\repository\io\opentelemetry\opentelemetry-context\1.31.0\opentelemetry-context-1.31.0.jar;C:\Users\charl\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.31.0\opentelemetry-exporter-logging-1.31.0.jar;C:\Users\charl\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.31.0\opentelemetry-sdk-common-1.31.0.jar;C:\Users\charl\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.31.0\opentelemetry-sdk-extension-autoconfigure-spi-1.31.0.jar;C:\Users\charl\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.31.0\opentelemetry-sdk-extension-autoconfigure-1.31.0.jar;C:\Users\charl\.m2\repository\io\opentelemetry\opentelemetry-api-events\1.31.0-alpha\opentelemetry-api-events-1.31.0-alpha.jar;C:\Users\charl\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.31.0\opentelemetry-sdk-trace-1.31.0.jar;C:\Users\charl\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.31.0\opentelemetry-sdk-1.31.0.jar;C:\Users\charl\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.31.0\opentelemetry-sdk-metrics-1.31.0.jar;C:\Users\charl\.m2\repository\io\opentelemetry\opentelemetry-extension-incubator\1.31.0-alpha\opentelemetry-extension-incubator-1.31.0-alpha.jar;C:\Users\charl\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.31.0\opentelemetry-sdk-logs-1.31.0.jar;C:\Users\charl\.m2\repository\io\opentelemetry\opentelemetry-semconv\1.28.0-alpha\opentelemetry-semconv-1.28.0-alpha.jar;C:\Users\charl\.m2\repository\net\bytebuddy\byte-buddy\1.14.10\byte-buddy-1.14.10.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-os\4.14.1\selenium-os-4.14.1.jar;C:\Users\charl\.m2\repository\org\apache\commons\commons-exec\1.3\commons-exec-1.3.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.14.1\selenium-safari-driver-4.14.1.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-support\4.14.1\selenium-support-4.14.1.jar;C:\Users\charl\.m2\repository\io\rest-assured\rest-assured\5.3.2\rest-assured-5.3.2.jar;C:\Users\charl\.m2\repository\org\apache\groovy\groovy\4.0.15\groovy-4.0.15.jar;C:\Users\charl\.m2\repository\org\apache\groovy\groovy-xml\4.0.15\groovy-xml-4.0.15.jar;C:\Users\charl\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\charl\.m2\repository\org\apache\httpcomponents\httpcore\4.4.16\httpcore-4.4.16.jar;C:\Users\charl\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\charl\.m2\repository\commons-codec\commons-codec\1.16.0\commons-codec-1.16.0.jar;C:\Users\charl\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\charl\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\charl\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\charl\.m2\repository\io\rest-assured\json-path\5.3.2\json-path-5.3.2.jar;C:\Users\charl\.m2\repository\org\apache\groovy\groovy-json\4.0.15\groovy-json-4.0.15.jar;C:\Users\charl\.m2\repository\io\rest-assured\rest-assured-common\5.3.2\rest-assured-common-5.3.2.jar;C:\Users\charl\.m2\repository\io\rest-assured\xml-path\5.3.2\xml-path-5.3.2.jar;C:\Users\charl\.m2\repository\org\springframework\boot\spring-boot-starter-security\3.2.0\spring-boot-starter-security-3.2.0.jar;C:\Users\charl\.m2\repository\org\springframework\boot\spring-boot-starter\3.2.0\spring-boot-starter-3.2.0.jar;C:\Users\charl\.m2\repository\org\springframework\boot\spring-boot\3.2.0\spring-boot-3.2.0.jar;C:\Users\charl\.m2\repository\org\springframework\boot\spring-boot-autoconfigure\3.2.0\spring-boot-autoconfigure-3.2.0.jar;C:\Users\charl\.m2\repository\org\springframework\boot\spring-boot-starter-logging\3.2.0\spring-boot-starter-logging-3.2.0.jar;C:\Users\charl\.m2\repository\ch\qos\logback\logback-classic\1.4.11\logback-classic-1.4.11.jar;C:\Users\charl\.m2\repository\ch\qos\logback\logback-core\1.4.11\logback-core-1.4.11.jar;C:\Users\charl\.m2\repository\org\apache\logging\log4j\log4j-to-slf4j\2.21.1\log4j-to-slf4j-2.21.1.jar;C:\Users\charl\.m2\repository\org\apache\logging\log4j\log4j-api\2.21.1\log4j-api-2.21.1.jar;C:\Users\charl\.m2\repository\org\slf4j\jul-to-slf4j\2.0.9\jul-to-slf4j-2.0.9.jar;C:\Users\charl\.m2\repository\jakarta\annotation\jakarta.annotation-api\2.1.1\jakarta.annotation-api-2.1.1.jar;C:\Users\charl\.m2\repository\org\yaml\snakeyaml\2.2\snakeyaml-2.2.jar;C:\Users\charl\.m2\repository\org\springframework\spring-aop\6.1.1\spring-aop-6.1.1.jar;C:\Users\charl\.m2\repository\org\springframework\spring-beans\6.1.1\spring-beans-6.1.1.jar;C:\Users\charl\.m2\repository\org\springframework\security\spring-security-config\6.2.0\spring-security-config-6.2.0.jar;C:\Users\charl\.m2\repository\org\springframework\spring-context\6.1.1\spring-context-6.1.1.jar;C:\Users\charl\.m2\repository\org\springframework\security\spring-security-web\6.2.0\spring-security-web-6.2.0.jar;C:\Users\charl\.m2\repository\org\springframework\spring-expression\6.1.1\spring-expression-6.1.1.jar;C:\Users\charl\.m2\repository\org\springframework\boot\spring-boot-starter-web\3.2.0\spring-boot-starter-web-3.2.0.jar;C:\Users\charl\.m2\repository\org\springframework\boot\spring-boot-starter-json\3.2.0\spring-boot-starter-json-3.2.0.jar;C:\Users\charl\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.15.3\jackson-datatype-jdk8-2.15.3.jar;C:\Users\charl\.m2\repository\com\fasterxml\jackson\module\jackson-module-parameter-names\2.15.3\jackson-module-parameter-names-2.15.3.jar;C:\Users\charl\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat\3.2.0\spring-boot-starter-tomcat-3.2.0.jar;C:\Users\charl\.m2\repository\org\apache\tomcat\embed\tomcat-embed-core\10.1.16\tomcat-embed-core-10.1.16.jar;C:\Users\charl\.m2\repository\org\apache\tomcat\embed\tomcat-embed-el\10.1.16\tomcat-embed-el-10.1.16.jar;C:\Users\charl\.m2\repository\org\apache\tomcat\embed\tomcat-embed-websocket\10.1.16\tomcat-embed-websocket-10.1.16.jar;C:\Users\charl\.m2\repository\org\springframework\spring-web\6.1.1\spring-web-6.1.1.jar;C:\Users\charl\.m2\repository\io\micrometer\micrometer-observation\1.12.0\micrometer-observation-1.12.0.jar;C:\Users\charl\.m2\repository\io\micrometer\micrometer-commons\1.12.0\micrometer-commons-1.12.0.jar;C:\Users\charl\.m2\repository\org\springframework\spring-webmvc\6.1.1\spring-webmvc-6.1.1.jar;C:\Users\charl\.m2\repository\org\springframework\boot\spring-boot-starter-test\3.2.0\spring-boot-starter-test-3.2.0.jar;C:\Users\charl\.m2\repository\org\springframework\boot\spring-boot-test\3.2.0\spring-boot-test-3.2.0.jar;C:\Users\charl\.m2\repository\org\springframework\boot\spring-boot-test-autoconfigure\3.2.0\spring-boot-test-autoconfigure-3.2.0.jar;C:\Users\charl\.m2\repository\com\jayway\jsonpath\json-path\2.8.0\json-path-2.8.0.jar;C:\Users\charl\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.1\jakarta.xml.bind-api-4.0.1.jar;C:\Users\charl\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.2\jakarta.activation-api-2.1.2.jar;C:\Users\charl\.m2\repository\net\minidev\json-smart\2.5.0\json-smart-2.5.0.jar;C:\Users\charl\.m2\repository\net\minidev\accessors-smart\2.5.0\accessors-smart-2.5.0.jar;C:\Users\charl\.m2\repository\org\ow2\asm\asm\9.3\asm-9.3.jar;C:\Users\charl\.m2\repository\org\assertj\assertj-core\3.24.2\assertj-core-3.24.2.jar;C:\Users\charl\.m2\repository\org\awaitility\awaitility\4.2.0\awaitility-4.2.0.jar;C:\Users\charl\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.1\junit-jupiter-5.10.1.jar;C:\Users\charl\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.1\junit-jupiter-api-5.10.1.jar;C:\Users\charl\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.1\junit-jupiter-params-5.10.1.jar;C:\Users\charl\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.1\junit-jupiter-engine-5.10.1.jar;C:\Users\charl\.m2\repository\org\mockito\mockito-core\5.7.0\mockito-core-5.7.0.jar;C:\Users\charl\.m2\repository\net\bytebuddy\byte-buddy-agent\1.14.10\byte-buddy-agent-1.14.10.jar;C:\Users\charl\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;C:\Users\charl\.m2\repository\org\mockito\mockito-junit-jupiter\5.7.0\mockito-junit-jupiter-5.7.0.jar;C:\Users\charl\.m2\repository\org\skyscreamer\jsonassert\1.5.1\jsonassert-1.5.1.jar;C:\Users\charl\.m2\repository\com\vaadin\external\google\android-json\0.0.20131108.vaadin1\android-json-0.0.20131108.vaadin1.jar;C:\Users\charl\.m2\repository\org\springframework\spring-core\6.1.1\spring-core-6.1.1.jar;C:\Users\charl\.m2\repository\org\springframework\spring-jcl\6.1.1\spring-jcl-6.1.1.jar;C:\Users\charl\.m2\repository\org\springframework\spring-test\6.1.1\spring-test-6.1.1.jar;C:\Users\charl\.m2\repository\org\xmlunit\xmlunit-core\2.9.1\xmlunit-core-2.9.1.jar;C:\Users\charl\.m2\repository\org\springframework\security\spring-security-test\6.2.0\spring-security-test-6.2.0.jar;C:\Users\charl\.m2\repository\org\springframework\security\spring-security-core\6.2.0\spring-security-core-6.2.0.jar;C:\Users\charl\.m2\repository\org\springframework\security\spring-security-crypto\6.2.0\spring-security-crypto-6.2.0.jar;"/>
+    <property name="java.vm.vendor" value="Microsoft"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://www.microsoft.com"/>
+    <property name="user.timezone" value="Europe/Paris"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="FR"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Microsoft\jdk-17.0.17.10-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\charl\AppData\Local\Temp\surefire16065158548996319047\surefirebooter-20260720155815913_3.jar C:\Users\charl\AppData\Local\Temp\surefire16065158548996319047 2026-07-20T15-58-15_463-jvmRun1 surefire-20260720155815913_1tmp surefire_0-20260720155815913_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="Z:\cours ESGI\BDD\cucumber-course\bdd\target\test-classes;Z:\cours ESGI\BDD\cucumber-course\bdd\target\classes;C:\Users\charl\.m2\repository\io\cucumber\cucumber-java\7.18.0\cucumber-java-7.18.0.jar;C:\Users\charl\.m2\repository\io\cucumber\cucumber-core\7.18.0\cucumber-core-7.18.0.jar;C:\Users\charl\.m2\repository\io\cucumber\cucumber-gherkin\7.18.0\cucumber-gherkin-7.18.0.jar;C:\Users\charl\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.18.0\cucumber-gherkin-messages-7.18.0.jar;C:\Users\charl\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\charl\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\charl\.m2\repository\io\cucumber\testng-xml-formatter\0.1.0\testng-xml-formatter-0.1.0.jar;C:\Users\charl\.m2\repository\io\cucumber\query\12.2.0\query-12.2.0.jar;C:\Users\charl\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\charl\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\charl\.m2\repository\io\cucumber\datatable\7.18.0\datatable-7.18.0.jar;C:\Users\charl\.m2\repository\io\cucumber\cucumber-plugin\7.18.0\cucumber-plugin-7.18.0.jar;C:\Users\charl\.m2\repository\io\cucumber\docstring\7.18.0\docstring-7.18.0.jar;C:\Users\charl\.m2\repository\io\cucumber\html-formatter\21.3.1\html-formatter-21.3.1.jar;C:\Users\charl\.m2\repository\io\cucumber\junit-xml-formatter\0.4.0\junit-xml-formatter-0.4.0.jar;C:\Users\charl\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\charl\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\charl\.m2\repository\io\cucumber\cucumber-junit\7.18.0\cucumber-junit-7.18.0.jar;C:\Users\charl\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\charl\.m2\repository\org\hamcrest\hamcrest-core\2.2\hamcrest-core-2.2.jar;C:\Users\charl\.m2\repository\org\junit\vintage\junit-vintage-engine\5.10.1\junit-vintage-engine-5.10.1.jar;C:\Users\charl\.m2\repository\org\junit\platform\junit-platform-engine\1.10.1\junit-platform-engine-1.10.1.jar;C:\Users\charl\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\charl\.m2\repository\org\junit\platform\junit-platform-commons\1.10.1\junit-platform-commons-1.10.1.jar;C:\Users\charl\.m2\repository\net\masterthought\cucumber-reporting\5.8.0\cucumber-reporting-5.8.0.jar;C:\Users\charl\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.15.3\jackson-databind-2.15.3.jar;C:\Users\charl\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.15.3\jackson-annotations-2.15.3.jar;C:\Users\charl\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.15.3\jackson-core-2.15.3.jar;C:\Users\charl\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.15.3\jackson-datatype-jsr310-2.15.3.jar;C:\Users\charl\.m2\repository\org\apache\velocity\velocity-engine-core\2.3\velocity-engine-core-2.3.jar;C:\Users\charl\.m2\repository\joda-time\joda-time\2.12.6\joda-time-2.12.6.jar;C:\Users\charl\.m2\repository\org\apache\commons\commons-configuration2\2.9.0\commons-configuration2-2.9.0.jar;C:\Users\charl\.m2\repository\org\apache\commons\commons-lang3\3.13.0\commons-lang3-3.13.0.jar;C:\Users\charl\.m2\repository\commons-io\commons-io\2.15.1\commons-io-2.15.1.jar;C:\Users\charl\.m2\repository\org\apache\commons\commons-text\1.11.0\commons-text-1.11.0.jar;C:\Users\charl\.m2\repository\org\jsoup\jsoup\1.17.2\jsoup-1.17.2.jar;C:\Users\charl\.m2\repository\com\googlecode\owasp-java-html-sanitizer\owasp-java-html-sanitizer\20220608.1\owasp-java-html-sanitizer-20220608.1.jar;C:\Users\charl\.m2\repository\com\google\guava\guava\33.0.0-jre\guava-33.0.0-jre.jar;C:\Users\charl\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\charl\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\charl\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\charl\.m2\repository\org\checkerframework\checker-qual\3.41.0\checker-qual-3.41.0.jar;C:\Users\charl\.m2\repository\com\google\errorprone\error_prone_annotations\2.23.0\error_prone_annotations-2.23.0.jar;C:\Users\charl\.m2\repository\com\google\j2objc\j2objc-annotations\2.8\j2objc-annotations-2.8.jar;C:\Users\charl\.m2\repository\org\slf4j\slf4j-api\2.0.9\slf4j-api-2.0.9.jar;C:\Users\charl\.m2\repository\org\slf4j\jcl-over-slf4j\2.0.9\jcl-over-slf4j-2.0.9.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-java\4.14.1\selenium-java-4.14.1.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-api\4.14.1\selenium-api-4.14.1.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.14.1\selenium-chrome-driver-4.14.1.jar;C:\Users\charl\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.14.1\selenium-chromium-driver-4.14.1.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-json\4.14.1\selenium-json-4.14.1.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.14.1\selenium-manager-4.14.1.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v116\4.14.1\selenium-devtools-v116-4.14.1.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v117\4.14.1\selenium-devtools-v117-4.14.1.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v118\4.14.1\selenium-devtools-v118-4.14.1.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.14.1\selenium-devtools-v85-4.14.1.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.14.1\selenium-edge-driver-4.14.1.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.14.1\selenium-firefox-driver-4.14.1.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-http\4.14.1\selenium-http-4.14.1.jar;C:\Users\charl\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.14.1\selenium-ie-driver-4.14.1.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.14.1\selenium-remote-driver-4.14.1.jar;C:\Users\charl\.m2\repository\io\opentelemetry\opentelemetry-api\1.31.0\opentelemetry-api-1.31.0.jar;C:\Users\charl\.m2\repository\io\opentelemetry\opentelemetry-context\1.31.0\opentelemetry-context-1.31.0.jar;C:\Users\charl\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.31.0\opentelemetry-exporter-logging-1.31.0.jar;C:\Users\charl\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.31.0\opentelemetry-sdk-common-1.31.0.jar;C:\Users\charl\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.31.0\opentelemetry-sdk-extension-autoconfigure-spi-1.31.0.jar;C:\Users\charl\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.31.0\opentelemetry-sdk-extension-autoconfigure-1.31.0.jar;C:\Users\charl\.m2\repository\io\opentelemetry\opentelemetry-api-events\1.31.0-alpha\opentelemetry-api-events-1.31.0-alpha.jar;C:\Users\charl\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.31.0\opentelemetry-sdk-trace-1.31.0.jar;C:\Users\charl\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.31.0\opentelemetry-sdk-1.31.0.jar;C:\Users\charl\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.31.0\opentelemetry-sdk-metrics-1.31.0.jar;C:\Users\charl\.m2\repository\io\opentelemetry\opentelemetry-extension-incubator\1.31.0-alpha\opentelemetry-extension-incubator-1.31.0-alpha.jar;C:\Users\charl\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.31.0\opentelemetry-sdk-logs-1.31.0.jar;C:\Users\charl\.m2\repository\io\opentelemetry\opentelemetry-semconv\1.28.0-alpha\opentelemetry-semconv-1.28.0-alpha.jar;C:\Users\charl\.m2\repository\net\bytebuddy\byte-buddy\1.14.10\byte-buddy-1.14.10.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-os\4.14.1\selenium-os-4.14.1.jar;C:\Users\charl\.m2\repository\org\apache\commons\commons-exec\1.3\commons-exec-1.3.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.14.1\selenium-safari-driver-4.14.1.jar;C:\Users\charl\.m2\repository\org\seleniumhq\selenium\selenium-support\4.14.1\selenium-support-4.14.1.jar;C:\Users\charl\.m2\repository\io\rest-assured\rest-assured\5.3.2\rest-assured-5.3.2.jar;C:\Users\charl\.m2\repository\org\apache\groovy\groovy\4.0.15\groovy-4.0.15.jar;C:\Users\charl\.m2\repository\org\apache\groovy\groovy-xml\4.0.15\groovy-xml-4.0.15.jar;C:\Users\charl\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\charl\.m2\repository\org\apache\httpcomponents\httpcore\4.4.16\httpcore-4.4.16.jar;C:\Users\charl\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\charl\.m2\repository\commons-codec\commons-codec\1.16.0\commons-codec-1.16.0.jar;C:\Users\charl\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\charl\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\charl\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\charl\.m2\repository\io\rest-assured\json-path\5.3.2\json-path-5.3.2.jar;C:\Users\charl\.m2\repository\org\apache\groovy\groovy-json\4.0.15\groovy-json-4.0.15.jar;C:\Users\charl\.m2\repository\io\rest-assured\rest-assured-common\5.3.2\rest-assured-common-5.3.2.jar;C:\Users\charl\.m2\repository\io\rest-assured\xml-path\5.3.2\xml-path-5.3.2.jar;C:\Users\charl\.m2\repository\org\springframework\boot\spring-boot-starter-security\3.2.0\spring-boot-starter-security-3.2.0.jar;C:\Users\charl\.m2\repository\org\springframework\boot\spring-boot-starter\3.2.0\spring-boot-starter-3.2.0.jar;C:\Users\charl\.m2\repository\org\springframework\boot\spring-boot\3.2.0\spring-boot-3.2.0.jar;C:\Users\charl\.m2\repository\org\springframework\boot\spring-boot-autoconfigure\3.2.0\spring-boot-autoconfigure-3.2.0.jar;C:\Users\charl\.m2\repository\org\springframework\boot\spring-boot-starter-logging\3.2.0\spring-boot-starter-logging-3.2.0.jar;C:\Users\charl\.m2\repository\ch\qos\logback\logback-classic\1.4.11\logback-classic-1.4.11.jar;C:\Users\charl\.m2\repository\ch\qos\logback\logback-core\1.4.11\logback-core-1.4.11.jar;C:\Users\charl\.m2\repository\org\apache\logging\log4j\log4j-to-slf4j\2.21.1\log4j-to-slf4j-2.21.1.jar;C:\Users\charl\.m2\repository\org\apache\logging\log4j\log4j-api\2.21.1\log4j-api-2.21.1.jar;C:\Users\charl\.m2\repository\org\slf4j\jul-to-slf4j\2.0.9\jul-to-slf4j-2.0.9.jar;C:\Users\charl\.m2\repository\jakarta\annotation\jakarta.annotation-api\2.1.1\jakarta.annotation-api-2.1.1.jar;C:\Users\charl\.m2\repository\org\yaml\snakeyaml\2.2\snakeyaml-2.2.jar;C:\Users\charl\.m2\repository\org\springframework\spring-aop\6.1.1\spring-aop-6.1.1.jar;C:\Users\charl\.m2\repository\org\springframework\spring-beans\6.1.1\spring-beans-6.1.1.jar;C:\Users\charl\.m2\repository\org\springframework\security\spring-security-config\6.2.0\spring-security-config-6.2.0.jar;C:\Users\charl\.m2\repository\org\springframework\spring-context\6.1.1\spring-context-6.1.1.jar;C:\Users\charl\.m2\repository\org\springframework\security\spring-security-web\6.2.0\spring-security-web-6.2.0.jar;C:\Users\charl\.m2\repository\org\springframework\spring-expression\6.1.1\spring-expression-6.1.1.jar;C:\Users\charl\.m2\repository\org\springframework\boot\spring-boot-starter-web\3.2.0\spring-boot-starter-web-3.2.0.jar;C:\Users\charl\.m2\repository\org\springframework\boot\spring-boot-starter-json\3.2.0\spring-boot-starter-json-3.2.0.jar;C:\Users\charl\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.15.3\jackson-datatype-jdk8-2.15.3.jar;C:\Users\charl\.m2\repository\com\fasterxml\jackson\module\jackson-module-parameter-names\2.15.3\jackson-module-parameter-names-2.15.3.jar;C:\Users\charl\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat\3.2.0\spring-boot-starter-tomcat-3.2.0.jar;C:\Users\charl\.m2\repository\org\apache\tomcat\embed\tomcat-embed-core\10.1.16\tomcat-embed-core-10.1.16.jar;C:\Users\charl\.m2\repository\org\apache\tomcat\embed\tomcat-embed-el\10.1.16\tomcat-embed-el-10.1.16.jar;C:\Users\charl\.m2\repository\org\apache\tomcat\embed\tomcat-embed-websocket\10.1.16\tomcat-embed-websocket-10.1.16.jar;C:\Users\charl\.m2\repository\org\springframework\spring-web\6.1.1\spring-web-6.1.1.jar;C:\Users\charl\.m2\repository\io\micrometer\micrometer-observation\1.12.0\micrometer-observation-1.12.0.jar;C:\Users\charl\.m2\repository\io\micrometer\micrometer-commons\1.12.0\micrometer-commons-1.12.0.jar;C:\Users\charl\.m2\repository\org\springframework\spring-webmvc\6.1.1\spring-webmvc-6.1.1.jar;C:\Users\charl\.m2\repository\org\springframework\boot\spring-boot-starter-test\3.2.0\spring-boot-starter-test-3.2.0.jar;C:\Users\charl\.m2\repository\org\springframework\boot\spring-boot-test\3.2.0\spring-boot-test-3.2.0.jar;C:\Users\charl\.m2\repository\org\springframework\boot\spring-boot-test-autoconfigure\3.2.0\spring-boot-test-autoconfigure-3.2.0.jar;C:\Users\charl\.m2\repository\com\jayway\jsonpath\json-path\2.8.0\json-path-2.8.0.jar;C:\Users\charl\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.1\jakarta.xml.bind-api-4.0.1.jar;C:\Users\charl\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.2\jakarta.activation-api-2.1.2.jar;C:\Users\charl\.m2\repository\net\minidev\json-smart\2.5.0\json-smart-2.5.0.jar;C:\Users\charl\.m2\repository\net\minidev\accessors-smart\2.5.0\accessors-smart-2.5.0.jar;C:\Users\charl\.m2\repository\org\ow2\asm\asm\9.3\asm-9.3.jar;C:\Users\charl\.m2\repository\org\assertj\assertj-core\3.24.2\assertj-core-3.24.2.jar;C:\Users\charl\.m2\repository\org\awaitility\awaitility\4.2.0\awaitility-4.2.0.jar;C:\Users\charl\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.1\junit-jupiter-5.10.1.jar;C:\Users\charl\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.1\junit-jupiter-api-5.10.1.jar;C:\Users\charl\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.1\junit-jupiter-params-5.10.1.jar;C:\Users\charl\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.1\junit-jupiter-engine-5.10.1.jar;C:\Users\charl\.m2\repository\org\mockito\mockito-core\5.7.0\mockito-core-5.7.0.jar;C:\Users\charl\.m2\repository\net\bytebuddy\byte-buddy-agent\1.14.10\byte-buddy-agent-1.14.10.jar;C:\Users\charl\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;C:\Users\charl\.m2\repository\org\mockito\mockito-junit-jupiter\5.7.0\mockito-junit-jupiter-5.7.0.jar;C:\Users\charl\.m2\repository\org\skyscreamer\jsonassert\1.5.1\jsonassert-1.5.1.jar;C:\Users\charl\.m2\repository\com\vaadin\external\google\android-json\0.0.20131108.vaadin1\android-json-0.0.20131108.vaadin1.jar;C:\Users\charl\.m2\repository\org\springframework\spring-core\6.1.1\spring-core-6.1.1.jar;C:\Users\charl\.m2\repository\org\springframework\spring-jcl\6.1.1\spring-jcl-6.1.1.jar;C:\Users\charl\.m2\repository\org\springframework\spring-test\6.1.1\spring-test-6.1.1.jar;C:\Users\charl\.m2\repository\org\xmlunit\xmlunit-core\2.9.1\xmlunit-core-2.9.1.jar;C:\Users\charl\.m2\repository\org\springframework\security\spring-security-test\6.2.0\spring-security-test-6.2.0.jar;C:\Users\charl\.m2\repository\org\springframework\security\spring-security-core\6.2.0\spring-security-core-6.2.0.jar;C:\Users\charl\.m2\repository\org\springframework\security\spring-security-crypto\6.2.0\spring-security-crypto-6.2.0.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\charl"/>
+    <property name="user.language" value="fr"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-10-21"/>
+    <property name="java.home" value="C:\Program Files\Microsoft\jdk-17.0.17.10-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="Z:\cours ESGI\BDD\cucumber-course\bdd"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\charl\AppData\Local\Temp\surefire16065158548996319047\surefirebooter-20260720155815913_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.17+10-LTS"/>
+    <property name="user.name" value="charl"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Microsoft-12574423"/>
+    <property name="localRepository" value="C:\Users\charl\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/microsoft/openjdk/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\charl\AppData\Local\Temp\"/>
+    <property name="java.version" value="17.0.17"/>
+    <property name="user.dir" value="Z:\cours ESGI\BDD\cucumber-course\bdd"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Microsoft\jdk-17.0.17.10-hotspot\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;c:\Users\charl\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\charl\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files\Microsoft\jdk-17.0.17.10-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.0.36-hotspot\bin;C:\Python313\Scripts\;C:\Python313\;C:\Windows\System32\HWAudioDriver;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Users\Administrator\AppData\Local\Microsoft\WindowsApps;C:\ProgramData\chocolatey\bin;C:\Program Files\Git\cmd;C:\Users\charl\AppData\Roaming\Maven\apache-maven-3.9.11\bin;C:\Program Files\Docker\Docker\resources\bin;C:\Users\charl\AppData\Local\nvm;C:\nvm4w\nodejs;C:\Users\charl\AppData\Roaming\php;C:\ProgramData\ComposerSetup\bin;C:\Users\charl\scoop\shims;C:\Users\charl\AppData\Local\Microsoft\WindowsApps;C:\Users\charl\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\charl\AppData\Roaming\npm;C:\Users\charl\AppData\Roaming\Maven\maven-mvnd-1.0.3-windows-amd64\bin;C:\Users\charl\AppData\Roaming\Maven\maven-mvnd-1.0.3-windows-amd64;C:\Users\charl\AppData\Local\Android\Sdk\platform-tools;C:\Users\charl\AppData\Local\Android\Sdk\cmdline-tools\latest\bin;C:\Users\charl\AppData\Local\nvm;C:\nvm4w\nodejs;C:\Users\charl\AppData\Roaming\php;C:\Users\charl\AppData\Roaming\Composer\vendor\bin;c:\Users\charl\.vscode\extensions\vscjava.vscode-java-debug-0.59.0\bundled\scripts\noConfigScripts;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Microsoft"/>
+    <property name="java.vm.version" value="17.0.17+10-LTS"/>
+    <property name="java.specification.maintenance.version" value="1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="Creating an empty order" classname="Cocktail Ordering" time="4.231">
+    <system-out><![CDATA[
+Scenario: Creating an empty order          # src/test/resources/dojo/cocktail.feature:8
+1️⃣ Premier hook - Configuration globale
+2️⃣ Deuxième hook - Configuration spécifique
+🔧 Setup: Connexion à la base de données
+📝 Scénario: Creating an empty order
+Database connected
+Database cleaned
+⏩ Avant step dans: Creating an empty order
+  Given Romeo who wants to buy a drink     # dojo.steps.CocktailSteps.romeo_who_wants_to_buy_a_drink()
+✓ Après step dans: Creating an empty order
+⏩ Avant step dans: Creating an empty order
+  When an order is declared for "Juliette" # dojo.steps.CocktailSteps.an_order_is_declared_for_Juliette(java.lang.String)
+✓ Après step dans: Creating an empty order
+⏩ Avant step dans: Creating an empty order
+  Then there is 0 cocktails in the order   # dojo.steps.CocktailSteps.there_is_cocktails_in_the_order(java.lang.Integer)
+✓ Après step dans: Creating an empty order
+🧹 Teardown: Nettoyage de la base de données
+✅ Statut: PASSED
+Database cleaned
+Database disconnected
+2️⃣ Premier teardown - Nettoyage spécifique
+1️⃣ Dernier teardown - Nettoyage global
+]]></system-out>
+    <system-err><![CDATA[juil. 20, 2026 3:58:19 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+AVERTISSEMENT: Unable to find CDP implementation matching 151
+juil. 20, 2026 3:58:19 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+AVERTISSEMENT: Unable to find version of CDP to use for 151.0.7922.34. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.14.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Sending a message with an order #1" classname="Cocktail Ordering" time="3.856">
+    <system-out><![CDATA[
+Scenario Outline: Sending a message with an order                # src/test/resources/dojo/cocktail.feature:19
+1️⃣ Premier hook - Configuration globale
+2️⃣ Deuxième hook - Configuration spécifique
+🔧 Setup: Connexion à la base de données
+📝 Scénario: Sending a message with an order
+Database connected
+Database cleaned
+⏩ Avant step dans: Sending a message with an order
+  Given Romeo who wants to buy a drink                           # dojo.steps.CocktailSteps.romeo_who_wants_to_buy_a_drink()
+✓ Après step dans: Sending a message with an order
+⏩ Avant step dans: Sending a message with an order
+  When an order is declared for "Juliette"                       # dojo.steps.CocktailSteps.an_order_is_declared_for_Juliette(java.lang.String)
+✓ Après step dans: Sending a message with an order
+⏩ Avant step dans: Sending a message with an order
+  And a message saying "Wanna chat?" is added                    # dojo.steps.CocktailSteps.a_message_saying_is_added(java.lang.String)
+✓ Après step dans: Sending a message with an order
+⏩ Avant step dans: Sending a message with an order
+  Then the ticket must say "From Romeo to Juliette: Wanna chat?" # dojo.steps.CocktailSteps.the_ticket_must_say(java.lang.String)
+✓ Après step dans: Sending a message with an order
+🧹 Teardown: Nettoyage de la base de données
+✅ Statut: PASSED
+Database cleaned
+Database disconnected
+2️⃣ Premier teardown - Nettoyage spécifique
+1️⃣ Dernier teardown - Nettoyage global
+]]></system-out>
+    <system-err><![CDATA[juil. 20, 2026 3:58:22 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+AVERTISSEMENT: Unable to find CDP implementation matching 151
+juil. 20, 2026 3:58:22 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+AVERTISSEMENT: Unable to find version of CDP to use for 151.0.7922.34. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.14.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Sending a message with an order #2" classname="Cocktail Ordering" time="4.543">
+    <system-out><![CDATA[
+Scenario Outline: Sending a message with an order      # src/test/resources/dojo/cocktail.feature:20
+1️⃣ Premier hook - Configuration globale
+2️⃣ Deuxième hook - Configuration spécifique
+🔧 Setup: Connexion à la base de données
+📝 Scénario: Sending a message with an order
+Database connected
+Database cleaned
+⏩ Avant step dans: Sending a message with an order
+  Given Romeo who wants to buy a drink                 # dojo.steps.CocktailSteps.romeo_who_wants_to_buy_a_drink()
+✓ Après step dans: Sending a message with an order
+⏩ Avant step dans: Sending a message with an order
+  When an order is declared for "Jerry"                # dojo.steps.CocktailSteps.an_order_is_declared_for_Juliette(java.lang.String)
+✓ Après step dans: Sending a message with an order
+⏩ Avant step dans: Sending a message with an order
+  And a message saying "Hei!" is added                 # dojo.steps.CocktailSteps.a_message_saying_is_added(java.lang.String)
+✓ Après step dans: Sending a message with an order
+⏩ Avant step dans: Sending a message with an order
+  Then the ticket must say "From Romeo to Jerry: Hei!" # dojo.steps.CocktailSteps.the_ticket_must_say(java.lang.String)
+✓ Après step dans: Sending a message with an order
+🧹 Teardown: Nettoyage de la base de données
+✅ Statut: PASSED
+Database cleaned
+Database disconnected
+2️⃣ Premier teardown - Nettoyage spécifique
+1️⃣ Dernier teardown - Nettoyage global
+]]></system-out>
+    <system-err><![CDATA[juil. 20, 2026 3:58:26 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+AVERTISSEMENT: Unable to find CDP implementation matching 151
+juil. 20, 2026 3:58:26 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+AVERTISSEMENT: Unable to find version of CDP to use for 151.0.7922.34. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.14.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Calculer le total d&apos;une commande" classname="Commandes" time="3.068">
+    <system-out><![CDATA[
+Scenario: Calculer le total d'une commande # src/test/resources/dojo/examples/commandes.feature:3
+1️⃣ Premier hook - Configuration globale
+2️⃣ Deuxième hook - Configuration spécifique
+🔧 Setup: Connexion à la base de données
+📝 Scénario: Calculer le total d'une commande
+Database connected
+Database cleaned
+⏩ Avant step dans: Calculer le total d'une commande
+Client connecté : Alice
+  Given je suis client "Alice"             # dojo.steps.CommandeSteps.je_suis_client(java.lang.String)
+✓ Après step dans: Calculer le total d'une commande
+⏩ Avant step dans: Calculer le total d'une commande
+Ajout article : Pomme x2 (0.5€/unité)
+Ajout article : Laptop x1 (999.0€/unité)
+  When je commande les articles suivants:  # dojo.steps.CommandeSteps.je_commande_les_articles_suivants(io.cucumber.datatable.DataTable)
+    | article | quantitÃ© |
+    | Pomme   | 2        |
+    | Laptop  | 1        |
+✓ Après step dans: Calculer le total d'une commande
+⏩ Avant step dans: Calculer le total d'une commande
+Total validé : 1000.0€
+  Then le total est de 1000.0 euros        # dojo.steps.CommandeSteps.le_total_est_de_euros(java.lang.Double)
+✓ Après step dans: Calculer le total d'une commande
+🧹 Teardown: Nettoyage de la base de données
+✅ Statut: PASSED
+Database cleaned
+Database disconnected
+2️⃣ Premier teardown - Nettoyage spécifique
+1️⃣ Dernier teardown - Nettoyage global
+]]></system-out>
+    <system-err><![CDATA[juil. 20, 2026 3:58:31 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+AVERTISSEMENT: Unable to find CDP implementation matching 151
+juil. 20, 2026 3:58:31 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+AVERTISSEMENT: Unable to find version of CDP to use for 151.0.7922.34. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.14.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Authentification via formulaire" classname="Authentification" time="3.269">
+    <system-out><![CDATA[
+Scenario: Authentification via formulaire                                     # src/test/resources/dojo/examples/login.feature:3
+1️⃣ Premier hook - Configuration globale
+2️⃣ Deuxième hook - Configuration spécifique
+🔧 Setup: Connexion à la base de données
+📝 Scénario: Authentification via formulaire
+Database connected
+Database cleaned
+⏩ Avant step dans: Authentification via formulaire
+  Given user navigates to "http://localhost:8080/home.html" by opening Chrome # dojo.steps.LoginSteps.user_navigates_to_login_page_by_opening_chrome(java.lang.String)
+✓ Après step dans: Authentification via formulaire
+⏩ Avant step dans: Authentification via formulaire
+  When user enters correct "login" AND "pass" values                          # dojo.steps.LoginSteps.userEntersCorrectANDValues(java.lang.String,java.lang.String)
+✓ Après step dans: Authentification via formulaire
+⏩ Avant step dans: Authentification via formulaire
+  Then user is directed to the homepage                                       # dojo.steps.LoginSteps.user_is_directed_to_the_homepage()
+✓ Après step dans: Authentification via formulaire
+🧹 Teardown: Nettoyage de la base de données
+✅ Statut: PASSED
+Database cleaned
+Database disconnected
+2️⃣ Premier teardown - Nettoyage spécifique
+1️⃣ Dernier teardown - Nettoyage global
+]]></system-out>
+    <system-err><![CDATA[juil. 20, 2026 3:58:34 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+AVERTISSEMENT: Unable to find CDP implementation matching 151
+juil. 20, 2026 3:58:34 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+AVERTISSEMENT: Unable to find version of CDP to use for 151.0.7922.34. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.14.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Ajouter plusieurs articles au panier" classname="Gestion du panier #1" time="3.193">
+    <system-out><![CDATA[
+Scenario: Ajouter plusieurs articles au panier   # src/test/resources/dojo/examples/panier.feature:3
+1️⃣ Premier hook - Configuration globale
+2️⃣ Deuxième hook - Configuration spécifique
+🔧 Setup: Connexion à la base de données
+📝 Scénario: Ajouter plusieurs articles au panier
+Database connected
+Database cleaned
+⏩ Avant step dans: Ajouter plusieurs articles au panier
+Page d'accueil ouverte
+  Given je suis sur la page d'accueil            # dojo.steps.PanierSteps.je_suis_sur_la_page_d_accueil()
+✓ Après step dans: Ajouter plusieurs articles au panier
+⏩ Avant step dans: Ajouter plusieurs articles au panier
+🛒 Ajout de: Pomme
+Article ajouté : Pomme
+🛒 Ajout de: Banane
+Article ajouté : Banane
+🛒 Ajout de: Orange
+Article ajouté : Orange
+  When j'ajoute les articles suivants au panier: # dojo.steps.PanierSteps.ajouterArticles(io.cucumber.datatable.DataTable)
+    | Pomme  |
+    | Banane |
+    | Orange |
+✓ Après step dans: Ajouter plusieurs articles au panier
+⏩ Avant step dans: Ajouter plusieurs articles au panier
+Panier contient 3 articles
+  Then le panier contient 3 articles             # dojo.steps.PanierSteps.le_panier_contient_articles(java.lang.Integer)
+✓ Après step dans: Ajouter plusieurs articles au panier
+🧹 Teardown: Nettoyage de la base de données
+✅ Statut: PASSED
+Database cleaned
+Database disconnected
+2️⃣ Premier teardown - Nettoyage spécifique
+1️⃣ Dernier teardown - Nettoyage global
+]]></system-out>
+    <system-err><![CDATA[juil. 20, 2026 3:58:37 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+AVERTISSEMENT: Unable to find CDP implementation matching 151
+juil. 20, 2026 3:58:37 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+AVERTISSEMENT: Unable to find version of CDP to use for 151.0.7922.34. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.14.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Créer plusieurs produits" classname="Gestion des produits #1" time="3.164">
+    <system-out><![CDATA[
+Scenario: CrÃ©er plusieurs produits    # src/test/resources/dojo/examples/produits.feature:3
+1️⃣ Premier hook - Configuration globale
+2️⃣ Deuxième hook - Configuration spécifique
+🔧 Setup: Connexion à la base de données
+📝 Scénario: Créer plusieurs produits
+Database connected
+Database cleaned
+⏩ Avant step dans: Créer plusieurs produits
+Utilisateur connecté en tant qu'admin
+  Given je suis administrateur        # dojo.steps.ProduitSteps.je_suis_administrateur()
+✓ Après step dans: Créer plusieurs produits
+⏩ Avant step dans: Créer plusieurs produits
+✅ Produit créé: Laptop (999,00€, stock: 10)
+✅ Produit créé: Souris (25,00€, stock: 50)
+  When je crÃ©e les produits suivants: # dojo.steps.ProduitSteps.creerProduits(io.cucumber.datatable.DataTable)
+    | nom    | prix | stock |
+    | Laptop | 999  | 10    |
+    | Souris | 25   | 50    |
+✓ Après step dans: Créer plusieurs produits
+⏩ Avant step dans: Créer plusieurs produits
+Nombre de produits validé : 2
+  Then 2 produits sont crÃ©Ã©s          # dojo.steps.ProduitSteps.produits_sont_crÃ©Ã©s(java.lang.Integer)
+✓ Après step dans: Créer plusieurs produits
+🧹 Teardown: Nettoyage de la base de données
+✅ Statut: PASSED
+Database cleaned
+Database disconnected
+2️⃣ Premier teardown - Nettoyage spécifique
+1️⃣ Dernier teardown - Nettoyage global
+]]></system-out>
+    <system-err><![CDATA[juil. 20, 2026 3:58:40 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+AVERTISSEMENT: Unable to find CDP implementation matching 151
+juil. 20, 2026 3:58:40 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+AVERTISSEMENT: Unable to find version of CDP to use for 151.0.7922.34. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.14.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Créer un profil complet" classname="Profil utilisateur #1" time="3.07">
+    <system-out><![CDATA[
+Scenario: CrÃ©er un profil complet         # src/test/resources/dojo/examples/profil.feature:3
+1️⃣ Premier hook - Configuration globale
+2️⃣ Deuxième hook - Configuration spécifique
+🔧 Setup: Connexion à la base de données
+📝 Scénario: Créer un profil complet
+Database connected
+Database cleaned
+⏩ Avant step dans: Créer un profil complet
+Page d'inscription ouverte
+  Given je suis sur la page d'inscription # dojo.steps.ProfilSteps.je_suis_sur_la_page_d_inscription()
+✓ Après step dans: Créer un profil complet
+⏩ Avant step dans: Créer un profil complet
+📝 Création du profil:
+  Nom: Dupont
+  Prénom: Jean
+  Email: jean@example.com
+  Téléphone: 0612345678
+  Ville: Paris
+  When je remplis le formulaire avec:     # dojo.steps.ProfilSteps.remplirFormulaire(java.util.Map<java.lang.String, java.lang.String>)
+    | Nom       | Dupont           |
+    | PrÃ©nom    | Jean             |
+    | Email     | jean@example.com |
+    | TÃ©lÃ©phone | 0612345678       |
+    | Ville     | Paris            |
+✓ Après step dans: Créer un profil complet
+⏩ Avant step dans: Créer un profil complet
+Profil créé avec succès
+  Then le profil est crÃ©Ã© avec succÃ¨s     # dojo.steps.ProfilSteps.le_profil_est_crÃ©Ã©_avec_succÃ¨s()
+✓ Après step dans: Créer un profil complet
+🧹 Teardown: Nettoyage de la base de données
+✅ Statut: PASSED
+Database cleaned
+Database disconnected
+2️⃣ Premier teardown - Nettoyage spécifique
+1️⃣ Dernier teardown - Nettoyage global
+]]></system-out>
+    <system-err><![CDATA[juil. 20, 2026 3:58:43 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+AVERTISSEMENT: Unable to find CDP implementation matching 151
+juil. 20, 2026 3:58:43 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+AVERTISSEMENT: Unable to find version of CDP to use for 151.0.7922.34. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.14.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Créer un utilisateur et le retrouver" classname="Gestion des utilisateurs #1" time="3.166">
+    <system-out><![CDATA[
+Scenario: CrÃ©er un utilisateur et le retrouver   # src/test/resources/dojo/examples/utilisateurs.feature:3
+1️⃣ Premier hook - Configuration globale
+2️⃣ Deuxième hook - Configuration spécifique
+🔧 Setup: Connexion à la base de données
+📝 Scénario: Créer un utilisateur et le retrouver
+Database connected
+Database cleaned
+⏩ Avant step dans: Créer un utilisateur et le retrouver
+Base de données vidée
+  Given la base de donnÃ©es est vide              # dojo.steps.UtilisateurSteps.la_base_de_donnÃ©es_est_vide()
+✓ Après step dans: Créer un utilisateur et le retrouver
+⏩ Avant step dans: Créer un utilisateur et le retrouver
+Utilisateur créé : Alice
+  When je crÃ©e un utilisateur "Alice"            # dojo.steps.UtilisateurSteps.je_crÃ©e_un_utilisateur(java.lang.String)
+✓ Après step dans: Créer un utilisateur et le retrouver
+⏩ Avant step dans: Créer un utilisateur et le retrouver
+Utilisateur trouvé : Alice
+  Then l'utilisateur "Alice" existe dans la base # dojo.steps.UtilisateurSteps.l_utilisateur_existe_dans_la_base(java.lang.String)
+✓ Après step dans: Créer un utilisateur et le retrouver
+🧹 Teardown: Nettoyage de la base de données
+✅ Statut: PASSED
+Database cleaned
+Database disconnected
+2️⃣ Premier teardown - Nettoyage spécifique
+1️⃣ Dernier teardown - Nettoyage global
+]]></system-out>
+    <system-err><![CDATA[juil. 20, 2026 3:58:47 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+AVERTISSEMENT: Unable to find CDP implementation matching 151
+juil. 20, 2026 3:58:47 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+AVERTISSEMENT: Unable to find version of CDP to use for 151.0.7922.34. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.14.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Appeler l&apos;API utilisateur" classname="Gestion des utilisateurs #1" time="2.505">
+    <system-out><![CDATA[
+Scenario: Appeler l'API utilisateur       # src/test/resources/dojo/examples/utilisateurs.feature:8
+1️⃣ Premier hook - Configuration globale
+2️⃣ Deuxième hook - Configuration spécifique
+🔧 Setup: Connexion à la base de données
+📝 Scénario: Appeler l'API utilisateur
+Database connected
+Database cleaned
+⏩ Avant step dans: Appeler l'API utilisateur
+API appelée : /users
+  When j'appelle l'API GET /users         # dojo.steps.UtilisateurSteps.j_appelle_l_api_get_users()
+✓ Après step dans: Appeler l'API utilisateur
+⏩ Avant step dans: Appeler l'API utilisateur
+Utilisateurs reçus : [Alice, Bob, Charlie]
+  Then je reÃ§ois une liste d'utilisateurs # dojo.steps.UtilisateurSteps.je_reÃ§ois_une_liste_d_utilisateurs()
+✓ Après step dans: Appeler l'API utilisateur
+🧹 Teardown: Nettoyage de la base de données
+✅ Statut: PASSED
+Database cleaned
+Database disconnected
+2️⃣ Premier teardown - Nettoyage spécifique
+1️⃣ Dernier teardown - Nettoyage global
+]]></system-out>
+    <system-err><![CDATA[juil. 20, 2026 3:58:50 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+AVERTISSEMENT: Unable to find CDP implementation matching 151
+juil. 20, 2026 3:58:50 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+AVERTISSEMENT: Unable to find version of CDP to use for 151.0.7922.34. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.14.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Activation du MFA par SMS(Authentification multi-facteurs " classname="Authentification multi-facteurs " time="5.213">
+    <system-out><![CDATA[
+@module:authentification @priority:haute @jira:AUTH-123 @version:2.5.0 @mfa @sÃ©curitÃ© @smoke
+Scenario: Activation du MFA par SMS                      # src/test/resources/dojo/steps/MFA.feature:8
+1️⃣ Premier hook - Configuration globale
+2️⃣ Deuxième hook - Configuration spécifique
+🔧 Setup: Connexion à la base de données
+📝 Scénario: Activation du MFA par SMS
+Database connected
+Database cleaned
+⏩ Avant step dans: Activation du MFA par SMS
+Connexion de l'utilisateur : alice@example.com
+  Given je suis connectÃ© en tant que "alice@example.com" # dojo.steps.MFASteps.je_suis_connectÃ©_en_tant_que(java.lang.String)
+✓ Après step dans: Activation du MFA par SMS
+⏩ Avant step dans: Activation du MFA par SMS
+Navigation vers la page : Paramètres de sécurité
+  And je suis sur la page "ParamÃ¨tres de sÃ©curitÃ©"       # dojo.steps.MFASteps.je_suis_sur_la_page(java.lang.String)
+✓ Après step dans: Activation du MFA par SMS
+⏩ Avant step dans: Activation du MFA par SMS
+Activation du MFA...
+  When j'active l'authentification Ã  deux facteurs       # dojo.steps.MFASteps.j_active_l_authentification_Ã _deux_facteurs()
+✓ Après step dans: Activation du MFA par SMS
+⏩ Avant step dans: Activation du MFA par SMS
+Méthode choisie : SMS
+  And je choisis "SMS" comme mÃ©thode                     # dojo.steps.MFASteps.je_choisis_comme_mÃ©thode(java.lang.String)
+✓ Après step dans: Activation du MFA par SMS
+⏩ Avant step dans: Activation du MFA par SMS
+Numéro saisi : +33612345678
+  And je saisis mon numÃ©ro "+33612345678"                # dojo.steps.MFASteps.je_saisis_mon_numÃ©ro(java.lang.String)
+✓ Après step dans: Activation du MFA par SMS
+⏩ Avant step dans: Activation du MFA par SMS
+Code de vérification SMS envoyé au +33612345678
+  Then je reÃ§ois un code de vÃ©rification par SMS         # dojo.steps.MFASteps.je_reÃ§ois_un_code_de_vÃ©rification_par_sms()
+✓ Après step dans: Activation du MFA par SMS
+⏩ Avant step dans: Activation du MFA par SMS
+Le MFA est activé pour alice@example.com
+  And le MFA est activÃ© sur mon compte                   # dojo.steps.MFASteps.le_mfa_est_activÃ©_sur_mon_compte()
+✓ Après step dans: Activation du MFA par SMS
+🧹 Teardown: Nettoyage de la base de données
+✅ Statut: PASSED
+Database cleaned
+Database disconnected
+2️⃣ Premier teardown - Nettoyage spécifique
+1️⃣ Dernier teardown - Nettoyage global
+]]></system-out>
+    <system-err><![CDATA[juil. 20, 2026 3:58:52 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+AVERTISSEMENT: Unable to find CDP implementation matching 151
+juil. 20, 2026 3:58:52 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+AVERTISSEMENT: Unable to find version of CDP to use for 151.0.7922.34. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.14.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Récupérer la liste des utilisateurs" classname="API Utilisateurs" time="6.072">
+    <system-out><![CDATA[
+@api
+Scenario: RÃ©cupÃ©rer la liste des utilisateurs      # src/test/resources/dojo/steps/api.feature:4
+1️⃣ Premier hook - Configuration globale
+2️⃣ Deuxième hook - Configuration spécifique
+🔧 Setup: Connexion à la base de données
+📝 Scénario: Récupérer la liste des utilisateurs
+Database connected
+Database cleaned
+🌐 Setup: Configuration du client API
+⏩ Avant step dans: Récupérer la liste des utilisateurs
+✅ API disponible
+  Given l'API est disponible                       # dojo.steps.ApiSteps.verifyApiAvailable()
+✓ Après step dans: Récupérer la liste des utilisateurs
+⏩ Avant step dans: Récupérer la liste des utilisateurs
+📤 GET /users
+📥 Statut: 200
+  When j'envoie une requÃªte GET Ã  "/users"         # dojo.steps.ApiSteps.sendGetRequest(java.lang.String)
+✓ Après step dans: Récupérer la liste des utilisateurs
+⏩ Avant step dans: Récupérer la liste des utilisateurs
+  Then le code de statut est 200                   # dojo.steps.ApiSteps.verifyStatusCode(int)
+✓ Après step dans: Récupérer la liste des utilisateurs
+⏩ Avant step dans: Récupérer la liste des utilisateurs
+  And la rÃ©ponse contient une liste d'utilisateurs # dojo.steps.ApiSteps.verifyUsersList()
+✓ Après step dans: Récupérer la liste des utilisateurs
+🔌 Teardown: Fermeture du client API
+🧹 Teardown: Nettoyage de la base de données
+✅ Statut: PASSED
+Database cleaned
+Database disconnected
+2️⃣ Premier teardown - Nettoyage spécifique
+1️⃣ Dernier teardown - Nettoyage global
+]]></system-out>
+    <system-err><![CDATA[juil. 20, 2026 3:58:57 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+AVERTISSEMENT: Unable to find CDP implementation matching 151
+juil. 20, 2026 3:58:57 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+AVERTISSEMENT: Unable to find version of CDP to use for 151.0.7922.34. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.14.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Créer un nouvel utilisateur" classname="API Utilisateurs" time="4.66">
+    <system-out><![CDATA[
+@api
+Scenario: CrÃ©er un nouvel utilisateur             # src/test/resources/dojo/steps/api.feature:11
+1️⃣ Premier hook - Configuration globale
+2️⃣ Deuxième hook - Configuration spécifique
+🔧 Setup: Connexion à la base de données
+📝 Scénario: Créer un nouvel utilisateur
+Database connected
+Database cleaned
+🌐 Setup: Configuration du client API
+⏩ Avant step dans: Créer un nouvel utilisateur
+✅ API disponible
+  Given l'API est disponible                      # dojo.steps.ApiSteps.verifyApiAvailable()
+✓ Après step dans: Créer un nouvel utilisateur
+⏩ Avant step dans: Créer un nouvel utilisateur
+📤 POST /users
+📝 Body: {name=Alice Smith, email=alice@example.com, role=admin}
+📥 Statut: 201
+  When j'envoie une requÃªte POST Ã  "/users" avec: # dojo.steps.ApiSteps.sendPostRequest(java.lang.String,java.util.Map<java.lang.String, java.lang.String>)
+    | name  | Alice Smith       |
+    | email | alice@example.com |
+    | role  | admin             |
+✓ Après step dans: Créer un nouvel utilisateur
+⏩ Avant step dans: Créer un nouvel utilisateur
+  Then le code de statut est 201                  # dojo.steps.ApiSteps.verifyStatusCode(int)
+✓ Après step dans: Créer un nouvel utilisateur
+⏩ Avant step dans: Créer un nouvel utilisateur
+  And la rÃ©ponse contient l'utilisateur crÃ©Ã©      # dojo.steps.ApiSteps.verifyCreatedUser()
+✓ Après step dans: Créer un nouvel utilisateur
+🔌 Teardown: Fermeture du client API
+🧹 Teardown: Nettoyage de la base de données
+✅ Statut: PASSED
+Database cleaned
+Database disconnected
+2️⃣ Premier teardown - Nettoyage spécifique
+1️⃣ Dernier teardown - Nettoyage global
+]]></system-out>
+    <system-err><![CDATA[juil. 20, 2026 3:59:04 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+AVERTISSEMENT: Unable to find CDP implementation matching 151
+juil. 20, 2026 3:59:04 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+AVERTISSEMENT: Unable to find version of CDP to use for 151.0.7922.34. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.14.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Commander différents paniers #1" classname="Commandes multiples" time="3.221">
+    <system-out><![CDATA[
+Scenario Outline: Commander diffÃ©rents paniers # src/test/resources/dojo/steps/commande.feature:13
+1️⃣ Premier hook - Configuration globale
+2️⃣ Deuxième hook - Configuration spécifique
+🔧 Setup: Connexion à la base de données
+📝 Scénario: Commander différents paniers
+Database connected
+Database cleaned
+⏩ Avant step dans: Commander différents paniers
+Client connecté : Standard
+  Given je suis client "Standard"              # dojo.steps.CommandeSteps.je_suis_client(java.lang.String)
+✓ Après step dans: Commander différents paniers
+⏩ Avant step dans: Commander différents paniers
+Ajout article : Pomme x2 (0.5€/unité)
+Ajout article : Banane x3 (1.5€/unité)
+  When je commande les articles suivants:      # dojo.steps.CommandeSteps.je_commande_les_articles_suivants(io.cucumber.datatable.DataTable)
+    | article | quantitÃ© |
+    | Pomme   | 2        |
+    | Banane  | 3        |
+✓ Après step dans: Commander différents paniers
+⏩ Avant step dans: Commander différents paniers
+Total validé : 5.5€
+  Then le total est de 5.50 euros              # dojo.steps.CommandeSteps.le_total_est_de_euros(java.lang.Double)
+✓ Après step dans: Commander différents paniers
+🧹 Teardown: Nettoyage de la base de données
+✅ Statut: PASSED
+Database cleaned
+Database disconnected
+2️⃣ Premier teardown - Nettoyage spécifique
+1️⃣ Dernier teardown - Nettoyage global
+]]></system-out>
+    <system-err><![CDATA[juil. 20, 2026 3:59:08 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+AVERTISSEMENT: Unable to find CDP implementation matching 151
+juil. 20, 2026 3:59:08 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+AVERTISSEMENT: Unable to find version of CDP to use for 151.0.7922.34. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.14.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Commander différents paniers #2" classname="Commandes multiples" time="3.212">
+    <system-out><![CDATA[
+Scenario Outline: Commander diffÃ©rents paniers # src/test/resources/dojo/steps/commande.feature:14
+1️⃣ Premier hook - Configuration globale
+2️⃣ Deuxième hook - Configuration spécifique
+🔧 Setup: Connexion à la base de données
+📝 Scénario: Commander différents paniers
+Database connected
+Database cleaned
+⏩ Avant step dans: Commander différents paniers
+Client connecté : Premium
+  Given je suis client "Premium"               # dojo.steps.CommandeSteps.je_suis_client(java.lang.String)
+✓ Après step dans: Commander différents paniers
+⏩ Avant step dans: Commander différents paniers
+Ajout article : Laptop x1 (999.0€/unité)
+Ajout article : Souris x2 (25.0€/unité)
+  When je commande les articles suivants:      # dojo.steps.CommandeSteps.je_commande_les_articles_suivants(io.cucumber.datatable.DataTable)
+    | article | quantitÃ© |
+    | Laptop  | 1        |
+    | Souris  | 2        |
+✓ Après step dans: Commander différents paniers
+⏩ Avant step dans: Commander différents paniers
+Total validé : 1049.0€
+  Then le total est de 1049 euros              # dojo.steps.CommandeSteps.le_total_est_de_euros(java.lang.Double)
+✓ Après step dans: Commander différents paniers
+🧹 Teardown: Nettoyage de la base de données
+✅ Statut: PASSED
+Database cleaned
+Database disconnected
+2️⃣ Premier teardown - Nettoyage spécifique
+1️⃣ Dernier teardown - Nettoyage global
+]]></system-out>
+    <system-err><![CDATA[juil. 20, 2026 3:59:12 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+AVERTISSEMENT: Unable to find CDP implementation matching 151
+juil. 20, 2026 3:59:12 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+AVERTISSEMENT: Unable to find version of CDP to use for 151.0.7922.34. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.14.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Connexion réussie avec des identifiants valides" classname="Connexion utilisateur" time="5.258">
+    <system-out><![CDATA[
+@authentification @critique @smoke @happy-path
+Scenario: Connexion rÃ©ussie avec des identifiants valides # src/test/resources/dojo/steps/connexion.feature:22
+1️⃣ Premier hook - Configuration globale
+2️⃣ Deuxième hook - Configuration spécifique
+🔧 Setup: Connexion à la base de données
+📝 Scénario: Connexion réussie avec des identifiants valides
+Database connected
+Database cleaned
+⏩ Avant step dans: Connexion réussie avec des identifiants valides
+Ouverture de la page de connexion
+  Given je suis sur la page de connexion                  # dojo.steps.ConnexionSteps.je_suis_sur_la_page_de_connexion()
+✓ Après step dans: Connexion réussie avec des identifiants valides
+⏩ Avant step dans: Connexion réussie avec des identifiants valides
+Email : alice@example.com
+  When je saisis "alice@example.com" comme email          # dojo.steps.ConnexionSteps.je_saisis_comme_email(java.lang.String)
+✓ Après step dans: Connexion réussie avec des identifiants valides
+⏩ Avant step dans: Connexion réussie avec des identifiants valides
+Mot de passe saisi
+  And je saisis "Pass123!" comme mot de passe             # dojo.steps.ConnexionSteps.je_saisis_comme_mot_de_passe(java.lang.String)
+✓ Après step dans: Connexion réussie avec des identifiants valides
+⏩ Avant step dans: Connexion réussie avec des identifiants valides
+Clic sur : Se connecter
+  And je clique sur "Se connecter"                        # dojo.steps.ConnexionSteps.je_clique_sur(java.lang.String)
+✓ Après step dans: Connexion réussie avec des identifiants valides
+⏩ Avant step dans: Connexion réussie avec des identifiants valides
+  Then je suis redirigÃ© vers le tableau de bord           # dojo.steps.ConnexionSteps.je_suis_redirigÃ©_vers_le_tableau_de_bord()
+✓ Après step dans: Connexion réussie avec des identifiants valides
+⏩ Avant step dans: Connexion réussie avec des identifiants valides
+  And je vois le message "Bienvenue Alice"                # dojo.steps.ConnexionSteps.je_vois_le_message(java.lang.String)
+✓ Après step dans: Connexion réussie avec des identifiants valides
+⏩ Avant step dans: Connexion réussie avec des identifiants valides
+  And ma session est active pour 30 minutes               # dojo.steps.ConnexionSteps.ma_session_est_active_pour_minutes(java.lang.Integer)
+✓ Après step dans: Connexion réussie avec des identifiants valides
+🧹 Teardown: Nettoyage de la base de données
+✅ Statut: PASSED
+Database cleaned
+Database disconnected
+2️⃣ Premier teardown - Nettoyage spécifique
+1️⃣ Dernier teardown - Nettoyage global
+]]></system-out>
+    <system-err><![CDATA[juil. 20, 2026 3:59:15 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+AVERTISSEMENT: Unable to find CDP implementation matching 151
+juil. 20, 2026 3:59:15 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+AVERTISSEMENT: Unable to find version of CDP to use for 151.0.7922.34. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.14.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Échec de connexion avec mot de passe incorrect" classname="Connexion utilisateur" time="4.738">
+    <system-out><![CDATA[
+@authentification @critique @sÃ©curitÃ©
+Scenario: Ã‰chec de connexion avec mot de passe incorrect    # src/test/resources/dojo/steps/connexion.feature:32
+1️⃣ Premier hook - Configuration globale
+2️⃣ Deuxième hook - Configuration spécifique
+🔧 Setup: Connexion à la base de données
+📝 Scénario: Échec de connexion avec mot de passe incorrect
+Database connected
+Database cleaned
+⏩ Avant step dans: Échec de connexion avec mot de passe incorrect
+Ouverture de la page de connexion
+  Given je suis sur la page de connexion                    # dojo.steps.ConnexionSteps.je_suis_sur_la_page_de_connexion()
+✓ Après step dans: Échec de connexion avec mot de passe incorrect
+⏩ Avant step dans: Échec de connexion avec mot de passe incorrect
+Email : alice@example.com
+  When je saisis "alice@example.com" comme email            # dojo.steps.ConnexionSteps.je_saisis_comme_email(java.lang.String)
+✓ Après step dans: Échec de connexion avec mot de passe incorrect
+⏩ Avant step dans: Échec de connexion avec mot de passe incorrect
+Mot de passe saisi
+  And je saisis "MauvaisMotDePasse" comme mot de passe      # dojo.steps.ConnexionSteps.je_saisis_comme_mot_de_passe(java.lang.String)
+✓ Après step dans: Échec de connexion avec mot de passe incorrect
+⏩ Avant step dans: Échec de connexion avec mot de passe incorrect
+Clic sur : Se connecter
+  And je clique sur "Se connecter"                          # dojo.steps.ConnexionSteps.je_clique_sur(java.lang.String)
+✓ Après step dans: Échec de connexion avec mot de passe incorrect
+⏩ Avant step dans: Échec de connexion avec mot de passe incorrect
+  Then je reste sur la page de connexion                    # dojo.steps.ConnexionSteps.je_reste_sur_la_page_de_connexion()
+✓ Après step dans: Échec de connexion avec mot de passe incorrect
+⏩ Avant step dans: Échec de connexion avec mot de passe incorrect
+  And je vois le message d'erreur "Identifiants incorrects" # dojo.steps.ConnexionSteps.je_vois_le_message_d_erreur(java.lang.String)
+✓ Après step dans: Échec de connexion avec mot de passe incorrect
+🧹 Teardown: Nettoyage de la base de données
+✅ Statut: PASSED
+Database cleaned
+Database disconnected
+2️⃣ Premier teardown - Nettoyage spécifique
+1️⃣ Dernier teardown - Nettoyage global
+]]></system-out>
+    <system-err><![CDATA[juil. 20, 2026 3:59:20 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+AVERTISSEMENT: Unable to find CDP implementation matching 151
+juil. 20, 2026 3:59:20 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+AVERTISSEMENT: Unable to find version of CDP to use for 151.0.7922.34. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.14.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Authentication" classname="Access home page" time="3.27">
+    <system-out><![CDATA[
+@login
+Scenario Outline: Authentication                                              # src/test/resources/dojo/steps/login.feature:12
+1️⃣ Premier hook - Configuration globale
+2️⃣ Deuxième hook - Configuration spécifique
+🔧 Setup: Connexion à la base de données
+📝 Scénario: Authentication
+Database connected
+Database cleaned
+⏩ Avant step dans: Authentication
+  Given user navigates to "http://localhost:8080/home.html" by opening Chrome # dojo.steps.LoginSteps.user_navigates_to_login_page_by_opening_chrome(java.lang.String)
+✓ Après step dans: Authentication
+⏩ Avant step dans: Authentication
+  When user enters correct "login" AND "pass" values                          # dojo.steps.LoginSteps.userEntersCorrectANDValues(java.lang.String,java.lang.String)
+✓ Après step dans: Authentication
+⏩ Avant step dans: Authentication
+  Then user is directed to the homepage                                       # dojo.steps.LoginSteps.user_is_directed_to_the_homepage()
+✓ Après step dans: Authentication
+🧹 Teardown: Nettoyage de la base de données
+✅ Statut: PASSED
+Database cleaned
+Database disconnected
+2️⃣ Premier teardown - Nettoyage spécifique
+1️⃣ Dernier teardown - Nettoyage global
+]]></system-out>
+    <system-err><![CDATA[juil. 20, 2026 3:59:25 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+AVERTISSEMENT: Unable to find CDP implementation matching 151
+juil. 20, 2026 3:59:25 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+AVERTISSEMENT: Unable to find version of CDP to use for 151.0.7922.34. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.14.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Ajouter plusieurs articles au panier" classname="Gestion du panier #2" time="3.196">
+    <system-out><![CDATA[
+Scenario: Ajouter plusieurs articles au panier   # src/test/resources/dojo/steps/panier.feature:3
+1️⃣ Premier hook - Configuration globale
+2️⃣ Deuxième hook - Configuration spécifique
+🔧 Setup: Connexion à la base de données
+📝 Scénario: Ajouter plusieurs articles au panier
+Database connected
+Database cleaned
+⏩ Avant step dans: Ajouter plusieurs articles au panier
+Page d'accueil ouverte
+  Given je suis sur la page d'accueil            # dojo.steps.PanierSteps.je_suis_sur_la_page_d_accueil()
+✓ Après step dans: Ajouter plusieurs articles au panier
+⏩ Avant step dans: Ajouter plusieurs articles au panier
+🛒 Ajout de: Pomme
+Article ajouté : Pomme
+🛒 Ajout de: Banane
+Article ajouté : Banane
+🛒 Ajout de: Orange
+Article ajouté : Orange
+  When j'ajoute les articles suivants au panier: # dojo.steps.PanierSteps.ajouterArticles(io.cucumber.datatable.DataTable)
+    | Pomme  |
+    | Banane |
+    | Orange |
+✓ Après step dans: Ajouter plusieurs articles au panier
+⏩ Avant step dans: Ajouter plusieurs articles au panier
+Panier contient 3 articles
+  Then le panier contient 3 articles             # dojo.steps.PanierSteps.le_panier_contient_articles(java.lang.Integer)
+✓ Après step dans: Ajouter plusieurs articles au panier
+🧹 Teardown: Nettoyage de la base de données
+✅ Statut: PASSED
+Database cleaned
+Database disconnected
+2️⃣ Premier teardown - Nettoyage spécifique
+1️⃣ Dernier teardown - Nettoyage global
+]]></system-out>
+    <system-err><![CDATA[juil. 20, 2026 3:59:28 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+AVERTISSEMENT: Unable to find CDP implementation matching 151
+juil. 20, 2026 3:59:28 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+AVERTISSEMENT: Unable to find version of CDP to use for 151.0.7922.34. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.14.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Créer plusieurs produits" classname="Gestion des produits #2" time="3.148">
+    <system-out><![CDATA[
+Scenario: CrÃ©er plusieurs produits    # src/test/resources/dojo/steps/produit.feature:3
+1️⃣ Premier hook - Configuration globale
+2️⃣ Deuxième hook - Configuration spécifique
+🔧 Setup: Connexion à la base de données
+📝 Scénario: Créer plusieurs produits
+Database connected
+Database cleaned
+⏩ Avant step dans: Créer plusieurs produits
+Utilisateur connecté en tant qu'admin
+  Given je suis administrateur        # dojo.steps.ProduitSteps.je_suis_administrateur()
+✓ Après step dans: Créer plusieurs produits
+⏩ Avant step dans: Créer plusieurs produits
+✅ Produit créé: Laptop (999,00€, stock: 10)
+✅ Produit créé: Souris (25,00€, stock: 50)
+✅ Produit créé: Clavier (75,00€, stock: 30)
+  When je crÃ©e les produits suivants: # dojo.steps.ProduitSteps.creerProduits(io.cucumber.datatable.DataTable)
+    | nom     | prix | stock |
+    | Laptop  | 999  | 10    |
+    | Souris  | 25   | 50    |
+    | Clavier | 75   | 30    |
+✓ Après step dans: Créer plusieurs produits
+⏩ Avant step dans: Créer plusieurs produits
+Nombre de produits validé : 3
+  Then 3 produits sont crÃ©Ã©s          # dojo.steps.ProduitSteps.produits_sont_crÃ©Ã©s(java.lang.Integer)
+✓ Après step dans: Créer plusieurs produits
+🧹 Teardown: Nettoyage de la base de données
+✅ Statut: PASSED
+Database cleaned
+Database disconnected
+2️⃣ Premier teardown - Nettoyage spécifique
+1️⃣ Dernier teardown - Nettoyage global
+]]></system-out>
+    <system-err><![CDATA[juil. 20, 2026 3:59:31 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+AVERTISSEMENT: Unable to find CDP implementation matching 151
+juil. 20, 2026 3:59:31 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+AVERTISSEMENT: Unable to find version of CDP to use for 151.0.7922.34. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.14.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Créer un profil complet" classname="Profil utilisateur #2" time="3.145">
+    <system-out><![CDATA[
+Scenario: CrÃ©er un profil complet         # src/test/resources/dojo/steps/profil.feature:3
+1️⃣ Premier hook - Configuration globale
+2️⃣ Deuxième hook - Configuration spécifique
+🔧 Setup: Connexion à la base de données
+📝 Scénario: Créer un profil complet
+Database connected
+Database cleaned
+⏩ Avant step dans: Créer un profil complet
+Page d'inscription ouverte
+  Given je suis sur la page d'inscription # dojo.steps.ProfilSteps.je_suis_sur_la_page_d_inscription()
+✓ Après step dans: Créer un profil complet
+⏩ Avant step dans: Créer un profil complet
+📝 Création du profil:
+  Nom: Dupont
+  Prénom: Jean
+  Email: jean@example.com
+  Téléphone: 0612345678
+  Ville: Paris
+  When je remplis le formulaire avec:     # dojo.steps.ProfilSteps.remplirFormulaire(java.util.Map<java.lang.String, java.lang.String>)
+    | Nom       | Dupont           |
+    | PrÃ©nom    | Jean             |
+    | Email     | jean@example.com |
+    | TÃ©lÃ©phone | 0612345678       |
+    | Ville     | Paris            |
+✓ Après step dans: Créer un profil complet
+⏩ Avant step dans: Créer un profil complet
+Profil créé avec succès
+  Then le profil est crÃ©Ã© avec succÃ¨s     # dojo.steps.ProfilSteps.le_profil_est_crÃ©Ã©_avec_succÃ¨s()
+✓ Après step dans: Créer un profil complet
+🧹 Teardown: Nettoyage de la base de données
+✅ Statut: PASSED
+Database cleaned
+Database disconnected
+2️⃣ Premier teardown - Nettoyage spécifique
+1️⃣ Dernier teardown - Nettoyage global
+]]></system-out>
+    <system-err><![CDATA[juil. 20, 2026 3:59:34 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+AVERTISSEMENT: Unable to find CDP implementation matching 151
+juil. 20, 2026 3:59:34 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+AVERTISSEMENT: Unable to find version of CDP to use for 151.0.7922.34. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.14.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Créer un utilisateur" classname="Gestion des utilisateurs #2" time="3.207">
+    <system-out><![CDATA[
+@database @cleanup
+Scenario: CrÃ©er un utilisateur                   # src/test/resources/dojo/steps/utilisateur.feature:4
+1️⃣ Premier hook - Configuration globale
+2️⃣ Deuxième hook - Configuration spécifique
+🔧 Setup: Connexion à la base de données
+📝 Scénario: Créer un utilisateur
+Database connected
+Database cleaned
+🗄️ Setup: Initialisation de la base de données
+⏩ Avant step dans: Créer un utilisateur
+Base de données vidée
+  Given la base de donnÃ©es est vide              # dojo.steps.UtilisateurSteps.la_base_de_donnÃ©es_est_vide()
+✓ Après step dans: Créer un utilisateur
+⏩ Avant step dans: Créer un utilisateur
+Utilisateur créé : Alice
+  When je crÃ©e un utilisateur "Alice"            # dojo.steps.UtilisateurSteps.je_crÃ©e_un_utilisateur(java.lang.String)
+✓ Après step dans: Créer un utilisateur
+⏩ Avant step dans: Créer un utilisateur
+Utilisateur trouvé : Alice
+  Then l'utilisateur "Alice" existe dans la base # dojo.steps.UtilisateurSteps.l_utilisateur_existe_dans_la_base(java.lang.String)
+✓ Après step dans: Créer un utilisateur
+🧹 Cleanup: Nettoyage complet de la base
+🧹 Teardown: Nettoyage de la base de données
+✅ Statut: PASSED
+Database cleaned
+Database disconnected
+2️⃣ Premier teardown - Nettoyage spécifique
+1️⃣ Dernier teardown - Nettoyage global
+]]></system-out>
+    <system-err><![CDATA[juil. 20, 2026 3:59:37 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+AVERTISSEMENT: Unable to find CDP implementation matching 151
+juil. 20, 2026 3:59:37 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+AVERTISSEMENT: Unable to find version of CDP to use for 151.0.7922.34. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.14.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Appeler l&apos;API utilisateur" classname="Gestion des utilisateurs #2" time="2.647">
+    <system-out><![CDATA[
+@api
+Scenario: Appeler l'API utilisateur       # src/test/resources/dojo/steps/utilisateur.feature:10
+1️⃣ Premier hook - Configuration globale
+2️⃣ Deuxième hook - Configuration spécifique
+🔧 Setup: Connexion à la base de données
+📝 Scénario: Appeler l'API utilisateur
+Database connected
+Database cleaned
+🌐 Setup: Configuration du client API
+⏩ Avant step dans: Appeler l'API utilisateur
+API appelée : /users
+  When j'appelle l'API GET /users         # dojo.steps.UtilisateurSteps.j_appelle_l_api_get_users()
+✓ Après step dans: Appeler l'API utilisateur
+⏩ Avant step dans: Appeler l'API utilisateur
+Utilisateurs reçus : [Alice, Bob, Charlie]
+  Then je reÃ§ois une liste d'utilisateurs # dojo.steps.UtilisateurSteps.je_reÃ§ois_une_liste_d_utilisateurs()
+✓ Après step dans: Appeler l'API utilisateur
+🔌 Teardown: Fermeture du client API
+🧹 Teardown: Nettoyage de la base de données
+✅ Statut: PASSED
+Database cleaned
+Database disconnected
+2️⃣ Premier teardown - Nettoyage spécifique
+1️⃣ Dernier teardown - Nettoyage global
+]]></system-out>
+    <system-err><![CDATA[juil. 20, 2026 3:59:41 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+AVERTISSEMENT: Unable to find CDP implementation matching 151
+juil. 20, 2026 3:59:41 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+AVERTISSEMENT: Unable to find version of CDP to use for 151.0.7922.34. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.14.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+</testsuite>

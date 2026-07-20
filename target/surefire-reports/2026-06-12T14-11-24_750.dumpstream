@@ -1,5 +1,0 @@
-# Created at 2026-06-12T14:11:25.583
-Boot Manifest-JAR contains absolute paths in classpath 'Z:\cours ESGI\BDD\cucumber-course\bdd\target\test-classes'
-Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
-'other' has different root
-

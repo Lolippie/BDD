@@ -7,12 +7,13 @@ import io.cucumber.junit.CucumberOptions;
 
 @RunWith(Cucumber.class)
 @CucumberOptions(
-  features = "src/test/resources",
+  features = "src/test/resources/banque",
+  glue = "banque",
   monochrome = true,
   plugin = {
     "pretty",
     "html:target/site/cucumber.html",
-    "json:target/site/cucumber.json"
+    "json:target/cucumber.json"
   }
 )
 public class RunCucumberTest {

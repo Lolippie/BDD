@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: tech.onedu.springlogin.RunCucumberTest
+-------------------------------------------------------------------------------
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 21.787 s - in tech.onedu.springlogin.RunCucumberTest

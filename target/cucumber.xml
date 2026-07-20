@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="85.109" tests="23" skipped="0" failures="0" errors="0">
+<testcase classname="Cocktail Ordering" name="Creating an empty order" time="4.222">
+<system-out><![CDATA[
+Given Romeo who wants to buy a drink........................................passed
+When an order is declared for "Juliette"....................................passed
+Then there is 0 cocktails in the order......................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Cocktail Ordering" name="Sending a message with an order - #1.1" time="3.85">
+<system-out><![CDATA[
+Given Romeo who wants to buy a drink........................................passed
+When an order is declared for "Juliette"....................................passed
+And a message saying "Wanna chat?" is added.................................passed
+Then the ticket must say "From Romeo to Juliette: Wanna chat?"..............passed
+]]></system-out>
+</testcase>
+<testcase classname="Cocktail Ordering" name="Sending a message with an order - #1.2" time="4.53">
+<system-out><![CDATA[
+Given Romeo who wants to buy a drink........................................passed
+When an order is declared for "Jerry".......................................passed
+And a message saying "Hei!" is added........................................passed
+Then the ticket must say "From Romeo to Jerry: Hei!"........................passed
+]]></system-out>
+</testcase>
+<testcase classname="Commandes" name="Calculer le total d'une commande" time="3.048">
+<system-out><![CDATA[
+Given je suis client "Alice"................................................passed
+When je commande les articles suivants:.....................................passed
+Then le total est de 1000.0 euros...........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Authentification" name="Authentification via formulaire" time="3.264">
+<system-out><![CDATA[
+Given user navigates to "http://localhost:8080/home.html" by opening Chrome.passed
+When user enters correct "login" AND "pass" values..........................passed
+Then user is directed to the homepage.......................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Gestion du panier" name="Ajouter plusieurs articles au panier" time="3.183">
+<system-out><![CDATA[
+Given je suis sur la page d'accueil.........................................passed
+When j'ajoute les articles suivants au panier:..............................passed
+Then le panier contient 3 articles..........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Gestion des produits" name="Créer plusieurs produits" time="3.159">
+<system-out><![CDATA[
+Given je suis administrateur................................................passed
+When je crée les produits suivants:.........................................passed
+Then 2 produits sont créés..................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Profil utilisateur" name="Créer un profil complet" time="3.065">
+<system-out><![CDATA[
+Given je suis sur la page d'inscription.....................................passed
+When je remplis le formulaire avec:.........................................passed
+Then le profil est créé avec succès.........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Gestion des utilisateurs" name="Créer un utilisateur et le retrouver" time="3.161">
+<system-out><![CDATA[
+Given la base de données est vide...........................................passed
+When je crée un utilisateur "Alice".........................................passed
+Then l'utilisateur "Alice" existe dans la base..............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Gestion des utilisateurs" name="Appeler l'API utilisateur" time="2.496">
+<system-out><![CDATA[
+When j'appelle l'API GET /users.............................................passed
+Then je reçois une liste d'utilisateurs.....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Authentification multi-facteurs (MFA)" name="Activation du MFA par SMS" time="5.209">
+<system-out><![CDATA[
+Given je suis connecté en tant que "alice@example.com"......................passed
+And je suis sur la page "Paramètres de sécurité"............................passed
+When j'active l'authentification à deux facteurs............................passed
+And je choisis "SMS" comme méthode..........................................passed
+And je saisis mon numéro "+33612345678".....................................passed
+Then je reçois un code de vérification par SMS..............................passed
+And le MFA est activé sur mon compte........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="API Utilisateurs" name="Récupérer la liste des utilisateurs" time="6.068">
+<system-out><![CDATA[
+Given l'API est disponible..................................................passed
+When j'envoie une requête GET à "/users"....................................passed
+Then le code de statut est 200..............................................passed
+And la réponse contient une liste d'utilisateurs............................passed
+]]></system-out>
+</testcase>
+<testcase classname="API Utilisateurs" name="Créer un nouvel utilisateur" time="4.658">
+<system-out><![CDATA[
+Given l'API est disponible..................................................passed
+When j'envoie une requête POST à "/users" avec:.............................passed
+Then le code de statut est 201..............................................passed
+And la réponse contient l'utilisateur créé..................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Commandes multiples" name="Commander différents paniers - #1.1" time="3.217">
+<system-out><![CDATA[
+Given je suis client "Standard".............................................passed
+When je commande les articles suivants:.....................................passed
+Then le total est de 5.50 euros.............................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Commandes multiples" name="Commander différents paniers - #1.2" time="3.209">
+<system-out><![CDATA[
+Given je suis client "Premium"..............................................passed
+When je commande les articles suivants:.....................................passed
+Then le total est de 1049 euros.............................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Connexion utilisateur" name="Connexion réussie avec des identifiants valides" time="5.256">
+<system-out><![CDATA[
+Given je suis sur la page de connexion......................................passed
+When je saisis "alice@example.com" comme email..............................passed
+And je saisis "Pass123!" comme mot de passe.................................passed
+And je clique sur "Se connecter"............................................passed
+Then je suis redirigé vers le tableau de bord...............................passed
+And je vois le message "Bienvenue Alice"....................................passed
+And ma session est active pour 30 minutes...................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Connexion utilisateur" name="Échec de connexion avec mot de passe incorrect" time="4.735">
+<system-out><![CDATA[
+Given je suis sur la page de connexion......................................passed
+When je saisis "alice@example.com" comme email..............................passed
+And je saisis "MauvaisMotDePasse" comme mot de passe........................passed
+And je clique sur "Se connecter"............................................passed
+Then je reste sur la page de connexion......................................passed
+And je vois le message d'erreur "Identifiants incorrects"...................passed
+]]></system-out>
+</testcase>
+<testcase classname="Access home page" name="Authentication - #1.1" time="3.266">
+<system-out><![CDATA[
+Given user navigates to "http://localhost:8080/home.html" by opening Chrome.passed
+When user enters correct "login" AND "pass" values..........................passed
+Then user is directed to the homepage.......................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Gestion du panier" name="Ajouter plusieurs articles au panier" time="3.194">
+<system-out><![CDATA[
+Given je suis sur la page d'accueil.........................................passed
+When j'ajoute les articles suivants au panier:..............................passed
+Then le panier contient 3 articles..........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Gestion des produits" name="Créer plusieurs produits" time="3.145">
+<system-out><![CDATA[
+Given je suis administrateur................................................passed
+When je crée les produits suivants:.........................................passed
+Then 3 produits sont créés..................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Profil utilisateur" name="Créer un profil complet" time="3.142">
+<system-out><![CDATA[
+Given je suis sur la page d'inscription.....................................passed
+When je remplis le formulaire avec:.........................................passed
+Then le profil est créé avec succès.........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Gestion des utilisateurs" name="Créer un utilisateur" time="3.206">
+<system-out><![CDATA[
+Given la base de données est vide...........................................passed
+When je crée un utilisateur "Alice".........................................passed
+Then l'utilisateur "Alice" existe dans la base..............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Gestion des utilisateurs" name="Appeler l'API utilisateur" time="2.643">
+<system-out><![CDATA[
+When j'appelle l'API GET /users.............................................passed
+Then je reçois une liste d'utilisateurs.....................................passed
+]]></system-out>
+</testcase>
+</testsuite>

@@ -1,3 +1,7 @@
 banque\Account.class
-banque\ATM.class
 banque\TransferService.class
+dojo\Order.class
+dojo\model\Produit.class
+banque\ATM.class
+tech\onedu\springlogin\SpringloginApplication.class
+dojo\model\Panier.class

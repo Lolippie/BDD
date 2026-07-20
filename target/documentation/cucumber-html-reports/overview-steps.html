@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+
+<script src="js/jquery.min.js"></script>
+<script src="js/jquery.tablesorter.min.js"></script>
+<script src="js/Chart.min.js"></script>
+<script src="js/moment.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+
+<link rel="stylesheet" href="css/bootstrap.min.css" type="text/css"/>
+<link rel="stylesheet" href="css/cucumber.css" type="text/css"/>
+<link rel="stylesheet" href="css/font-awesome.min.css"/>
+<link rel="shortcut icon" href="images/favicon.png"/>
+
+<script>
+$(document).ready(function() {
+    // this will tell tablesorter to try looking for the data-value attribute
+    // if present, it'll sort by that instead
+    // otherwise, it'll sort by the text content of the table cell
+    $("#tablesorter").tablesorter({
+        textAttribute: 'data-value',
+        // ignores the first row of the header, the 'scenario', 'steps', since
+        // sorting those doesn't make sense
+        selectorHeaders: '> thead tr:not(.dont-sort) th',
+        // use a stable sort
+        sortStable: true
+    });
+});
+</script>
+
+
+
+
+
+
+
+
+
+
+
+<title>Cucumber Reports (no 1) - Steps Overview</title>
+
+</head>
+<body>
+
+<nav class="navbar navbar-default navbar-fixed-top" id="navigation">
+  <div class="container-fluid">
+    <div class="collapse navbar-collapse">
+      <p class="navbar-text navbar-left">Cucumber Report</p>
+      <ul class="nav navbar-nav navbar-right">
+        <li role="presentation" ><a href="overview-features.html">Features</a></li>
+        <li role="presentation" ><a href="overview-tags.html">Tags</a></li>
+        <li role="presentation"     class="active" ><a href="overview-steps.html">Steps</a></li>
+        <li role="presentation" ><a href="overview-failures.html">Failures</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<div class="container-fluid">
+  <div class="col-md-5 col-md-offset-1">
+
+<table class="table table-bordered" id="build-info">
+  <thead>
+    <tr>
+      <th>Project</th>
+        <th>Number</th>
+      <th>Date</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="info">
+      <td>Documentation Vivante</td>
+        <td>1</td>
+      <td>20 juil. 2026, 15:55</td>
+    </tr>
+  </tbody>
+</table>
+
+  </div>
+  <div class="col-md-3 col-md-offset-2">
+  </div>
+</div>
+
+
+<div id="report-lead" class="container-fluid">
+  <div class="col-md-10 col-md-offset-1">
+    <h2>Steps Statistics</h2>
+      <p>The following graph shows step statistics for this build. Below list is based on results.
+ step does not provide information about result then is not listed below.
+ Additionally @Before and @After are not counted because they are part of the scenarios, not steps.</p>
+  </div>
+</div>
+
+<div class="container-fluid" id="report">
+  <div class="row">
+    <div class="col-md-10 col-md-offset-1">
+      <table id="tablesorter" class="stats-table table-hover">
+
+        <thead>
+          <tr class="header">
+            <th>Implementation</th>
+            <th>Occurrences</th>
+            <th>Average duration</th>
+            <th>Max duration</th>
+            <th>Total durations</th>
+            <th>Ratio</th>
+          </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+              <td class="location">dojo.hooks.DatabaseHooks.setupDatabase(io.cucumber.java.Scenario)</td>
+              <td>30</td>
+              <td class="duration" data-value="372703">0.000</td>
+              <td class="duration" data-value="372703">0.004</td>
+              <td class="duration" data-value="11181100">0.011</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.hooks.DatabaseHooks.teardownDatabase(io.cucumber.java.Scenario)</td>
+              <td>30</td>
+              <td class="duration" data-value="349683">0.000</td>
+              <td class="duration" data-value="349683">0.005</td>
+              <td class="duration" data-value="10490500">0.010</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.hooks.OrderedHooks.setupFirst()</td>
+              <td>30</td>
+              <td class="duration" data-value="179173">0.000</td>
+              <td class="duration" data-value="179173">0.002</td>
+              <td class="duration" data-value="5375200">0.005</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.hooks.OrderedHooks.setupSecond()</td>
+              <td>30</td>
+              <td class="duration" data-value="218296">0.000</td>
+              <td class="duration" data-value="218296">0.002</td>
+              <td class="duration" data-value="6548900">0.006</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.hooks.OrderedHooks.teardownFirst()</td>
+              <td>30</td>
+              <td class="duration" data-value="80860">0.000</td>
+              <td class="duration" data-value="80860">0.001</td>
+              <td class="duration" data-value="2425800">0.002</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.hooks.OrderedHooks.teardownLast()</td>
+              <td>30</td>
+              <td class="duration" data-value="71546">0.000</td>
+              <td class="duration" data-value="71546">0.001</td>
+              <td class="duration" data-value="2146400">0.002</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.hooks.TaggedHooks.cleanupDatabase()</td>
+              <td>1</td>
+              <td class="duration" data-value="2037200">0.002</td>
+              <td class="duration" data-value="2037200">0.002</td>
+              <td class="duration" data-value="2037200">0.002</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.hooks.TaggedHooks.setupApiClient()</td>
+              <td>3</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.hooks.TaggedHooks.setupDatabase()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.hooks.TaggedHooks.teardownApiClient()</td>
+              <td>3</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.ApiSteps.sendGetRequest(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="592458700">0.592</td>
+              <td class="duration" data-value="592458700">0.592</td>
+              <td class="duration" data-value="592458700">0.592</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.ApiSteps.sendPostRequest(java.lang.String,java.util.Map&lt;java.lang.String, java.lang.String&gt;)</td>
+              <td>1</td>
+              <td class="duration" data-value="673414200">0.673</td>
+              <td class="duration" data-value="673414200">0.673</td>
+              <td class="duration" data-value="673414200">0.673</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.ApiSteps.verifyApiAvailable()</td>
+              <td>2</td>
+              <td class="duration" data-value="2340139150">2.340</td>
+              <td class="duration" data-value="2340139150">3.919</td>
+              <td class="duration" data-value="4680278300">4.680</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.ApiSteps.verifyCreatedUser()</td>
+              <td>1</td>
+              <td class="duration" data-value="38453000">0.038</td>
+              <td class="duration" data-value="38453000">0.038</td>
+              <td class="duration" data-value="38453000">0.038</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.ApiSteps.verifyStatusCode(int)</td>
+              <td>2</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.ApiSteps.verifyUsersList()</td>
+              <td>1</td>
+              <td class="duration" data-value="639562100">0.639</td>
+              <td class="duration" data-value="639562100">0.639</td>
+              <td class="duration" data-value="639562100">0.639</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.CocktailSteps.a_message_saying_is_added(java.lang.String)</td>
+              <td>2</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.CocktailSteps.an_order_is_declared_for_Juliette(java.lang.String)</td>
+              <td>3</td>
+              <td class="duration" data-value="509733">0.000</td>
+              <td class="duration" data-value="509733">0.001</td>
+              <td class="duration" data-value="1529200">0.001</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.CocktailSteps.romeo_who_wants_to_buy_a_drink()</td>
+              <td>3</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.CocktailSteps.the_ticket_must_say(java.lang.String)</td>
+              <td>2</td>
+              <td class="duration" data-value="4003650">0.004</td>
+              <td class="duration" data-value="4003650">0.006</td>
+              <td class="duration" data-value="8007300">0.008</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.CocktailSteps.there_is_cocktails_in_the_order(java.lang.Integer)</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.CommandeSteps.je_commande_les_articles_suivants(io.cucumber.datatable.DataTable)</td>
+              <td>4</td>
+              <td class="duration" data-value="747150">0.000</td>
+              <td class="duration" data-value="747150">0.002</td>
+              <td class="duration" data-value="2988600">0.002</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.CommandeSteps.je_suis_client(java.lang.String)</td>
+              <td>4</td>
+              <td class="duration" data-value="250275">0.000</td>
+              <td class="duration" data-value="250275">0.001</td>
+              <td class="duration" data-value="1001100">0.001</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.CommandeSteps.le_total_est_de_euros(java.lang.Double)</td>
+              <td>4</td>
+              <td class="duration" data-value="633750">0.000</td>
+              <td class="duration" data-value="633750">0.001</td>
+              <td class="duration" data-value="2535000">0.002</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.ConnexionSteps.je_clique_sur(java.lang.String)</td>
+              <td>2</td>
+              <td class="duration" data-value="500400">0.000</td>
+              <td class="duration" data-value="500400">0.001</td>
+              <td class="duration" data-value="1000800">0.001</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.ConnexionSteps.je_reste_sur_la_page_de_connexion()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.ConnexionSteps.je_saisis_comme_email(java.lang.String)</td>
+              <td>2</td>
+              <td class="duration" data-value="512900">0.000</td>
+              <td class="duration" data-value="512900">0.001</td>
+              <td class="duration" data-value="1025800">0.001</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.ConnexionSteps.je_saisis_comme_mot_de_passe(java.lang.String)</td>
+              <td>2</td>
+              <td class="duration" data-value="492400">0.000</td>
+              <td class="duration" data-value="492400">0.000</td>
+              <td class="duration" data-value="984800">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.ConnexionSteps.je_suis_redirig&eacute;_vers_le_tableau_de_bord()</td>
+              <td>1</td>
+              <td class="duration" data-value="4111900">0.004</td>
+              <td class="duration" data-value="4111900">0.004</td>
+              <td class="duration" data-value="4111900">0.004</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.ConnexionSteps.je_suis_sur_la_page_de_connexion()</td>
+              <td>2</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.ConnexionSteps.je_vois_le_message(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="1002700">0.001</td>
+              <td class="duration" data-value="1002700">0.001</td>
+              <td class="duration" data-value="1002700">0.001</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.ConnexionSteps.je_vois_le_message_d_erreur(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.ConnexionSteps.ma_session_est_active_pour_minutes(java.lang.Integer)</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.LoginSteps.setUpDriver()</td>
+              <td>30</td>
+              <td class="duration" data-value="1204893966">1.204</td>
+              <td class="duration" data-value="1204893966">2.655</td>
+              <td class="duration" data-value="36146819000">36.146</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.LoginSteps.tearDown()</td>
+              <td>30</td>
+              <td class="duration" data-value="497373476">0.497</td>
+              <td class="duration" data-value="497373476">0.853</td>
+              <td class="duration" data-value="14921204300">14.921</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.LoginSteps.userEntersCorrectANDValues(java.lang.String,java.lang.String)</td>
+              <td>3</td>
+              <td class="duration" data-value="12461400">0.012</td>
+              <td class="duration" data-value="12461400">0.013</td>
+              <td class="duration" data-value="37384200">0.037</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.LoginSteps.user_is_directed_to_the_homepage()</td>
+              <td>3</td>
+              <td class="duration" data-value="38077166">0.038</td>
+              <td class="duration" data-value="38077166">0.072</td>
+              <td class="duration" data-value="114231500">0.114</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.LoginSteps.user_navigates_to_login_page_by_opening_chrome(java.lang.String)</td>
+              <td>3</td>
+              <td class="duration" data-value="56230833">0.056</td>
+              <td class="duration" data-value="56230833">0.060</td>
+              <td class="duration" data-value="168692500">0.168</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.MFASteps.j_active_l_authentification_&agrave;_deux_facteurs()</td>
+              <td>1</td>
+              <td class="duration" data-value="3086900">0.003</td>
+              <td class="duration" data-value="3086900">0.003</td>
+              <td class="duration" data-value="3086900">0.003</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.MFASteps.je_choisis_comme_m&eacute;thode(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.MFASteps.je_re&ccedil;ois_un_code_de_v&eacute;rification_par_sms()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.MFASteps.je_saisis_mon_num&eacute;ro(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="514200">0.000</td>
+              <td class="duration" data-value="514200">0.000</td>
+              <td class="duration" data-value="514200">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.MFASteps.je_suis_connect&eacute;_en_tant_que(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.MFASteps.je_suis_sur_la_page(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.MFASteps.le_mfa_est_activ&eacute;_sur_mon_compte()</td>
+              <td>1</td>
+              <td class="duration" data-value="2270000">0.002</td>
+              <td class="duration" data-value="2270000">0.002</td>
+              <td class="duration" data-value="2270000">0.002</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.PanierSteps.ajouterArticles(io.cucumber.datatable.DataTable)</td>
+              <td>3</td>
+              <td class="duration" data-value="660233">0.000</td>
+              <td class="duration" data-value="660233">0.001</td>
+              <td class="duration" data-value="1980700">0.001</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.PanierSteps.je_suis_sur_la_page_d_accueil()</td>
+              <td>3</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.PanierSteps.le_panier_contient_articles(java.lang.Integer)</td>
+              <td>3</td>
+              <td class="duration" data-value="333166">0.000</td>
+              <td class="duration" data-value="333166">0.000</td>
+              <td class="duration" data-value="999500">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.ProduitSteps.creerProduits(io.cucumber.datatable.DataTable)</td>
+              <td>3</td>
+              <td class="duration" data-value="1397666">0.001</td>
+              <td class="duration" data-value="1397666">0.003</td>
+              <td class="duration" data-value="4193000">0.004</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.ProduitSteps.je_suis_administrateur()</td>
+              <td>3</td>
+              <td class="duration" data-value="168900">0.000</td>
+              <td class="duration" data-value="168900">0.000</td>
+              <td class="duration" data-value="506700">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.ProduitSteps.produits_sont_cr&eacute;&eacute;s(java.lang.Integer)</td>
+              <td>3</td>
+              <td class="duration" data-value="328266">0.000</td>
+              <td class="duration" data-value="328266">0.000</td>
+              <td class="duration" data-value="984800">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.ProfilSteps.je_suis_sur_la_page_d_inscription()</td>
+              <td>3</td>
+              <td class="duration" data-value="335533">0.000</td>
+              <td class="duration" data-value="335533">0.001</td>
+              <td class="duration" data-value="1006600">0.001</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.ProfilSteps.le_profil_est_cr&eacute;&eacute;_avec_succ&egrave;s()</td>
+              <td>3</td>
+              <td class="duration" data-value="331400">0.000</td>
+              <td class="duration" data-value="331400">0.000</td>
+              <td class="duration" data-value="994200">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.ProfilSteps.remplirFormulaire(java.util.Map&lt;java.lang.String, java.lang.String&gt;)</td>
+              <td>3</td>
+              <td class="duration" data-value="663166">0.000</td>
+              <td class="duration" data-value="663166">0.000</td>
+              <td class="duration" data-value="1989500">0.001</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.UtilisateurSteps.j_appelle_l_api_get_users()</td>
+              <td>3</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.UtilisateurSteps.je_cr&eacute;e_un_utilisateur(java.lang.String)</td>
+              <td>3</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.UtilisateurSteps.je_re&ccedil;ois_une_liste_d_utilisateurs()</td>
+              <td>3</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.UtilisateurSteps.l_utilisateur_existe_dans_la_base(java.lang.String)</td>
+              <td>3</td>
+              <td class="duration" data-value="279400">0.000</td>
+              <td class="duration" data-value="279400">0.000</td>
+              <td class="duration" data-value="838200">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">dojo.steps.UtilisateurSteps.la_base_de_donn&eacute;es_est_vide()</td>
+              <td>3</td>
+              <td class="duration" data-value="562900">0.000</td>
+              <td class="duration" data-value="562900">0.001</td>
+              <td class="duration" data-value="1688700">0.001</td>
+              <td class="passed">100.00%</td>
+            </tr>
+        </tbody>
+
+        <tfoot class="total">
+          <tr>
+            <td>59</td>
+            <td>350</td>
+            <td class="duration">0.165</td>
+            <td class="duration">36.146</td>
+            <td class="duration">58.097</td>
+            <td>Totals</td>
+          </tr>
+        </tfoot>
+
+      </table>
+    </div>
+  </div>
+</div>
+
+
+<nav class="navbar navbar-default" id="footer">
+  <div class="container-fluid">
+    <p class="navbar-text navbar-right">
+        <small>generate Cucumber HTML reports via:&nbsp;</small>
+        <a class="navbar-link" href="https://github.com/jenkinsci/cucumber-reports-plugin">Jenkins Plugin</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/cucumber-reporting">Standalone</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/cucumber-sandwich">Sandwich</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/maven-cucumber-reporting">Maven</a>
+        &nbsp;&nbsp;
+    </p>
+  </div>
+</nav>
+
+</body>
+</html>
